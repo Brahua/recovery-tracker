@@ -100,7 +100,7 @@ test.describe.serial("accessibility (axe)", () => {
 
     test("landing has no WCAG A/AA violations", async ({ page }) => {
       await page.goto("/");
-      await expect(page.getByRole("heading", { name: "Vuelve mas fuerte." })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Vuelve más fuerte." })).toBeVisible();
       await expectNoAxeViolations(page);
     });
 

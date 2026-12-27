@@ -7,6 +7,7 @@ The format is based on Keep a Changelog and this project currently follows Seman
 ## [Unreleased]
 
 ### Changed
+- Landing copy: added the missing Spanish accents.
 - The nightly closeout is replaced by an optional morning check-in, "¿Cómo amaneciste?": last night's sleep (hours and quality), pain and stiffness on waking, and the rebound from the day before (asked only when that day had sessions). New table `morning_checkins` (migration `20261117000000_morning_checkins.sql`, additive); older closeouts stay readable and editable. Hoy offers it all day, Historial shows and edits it, the reminder asks for it (08:00 by default) and Insights and the Reporte read both sources through `lib/daily-signals`, tying each rebound to the day of the sessions it answers to. Spec: `docs/specs/morning-checkin-and-daily-goal-spec.md`.
 - Production moved to https://recovery.brahua.com.
 - CI confirms the production migration push (`supabase db push --linked --yes`): Supabase CLI 3.x asks first and applies nothing without a terminal.

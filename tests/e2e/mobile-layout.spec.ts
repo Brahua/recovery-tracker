@@ -5,7 +5,7 @@ import { addRecoveryDays, getRecoveryDateKey } from "@/lib/recovery-date";
 test.use({ viewport: { width: 390, height: 844 }, hasTouch: true });
 
 async function expectAboveTabBar(page: Page, action: Locator) {
-  const tabBar = page.getByRole("navigation", { name: "Navegacion principal movil" });
+  const tabBar = page.getByRole("navigation", { name: "Navegación principal móvil" });
   await expect(tabBar).toBeVisible();
   await expect(action).toBeVisible();
 
@@ -26,7 +26,7 @@ async function expectAboveTabBar(page: Page, action: Locator) {
 test.describe("mobile fixed action bars", () => {
   test("session save button sits above the tab bar", async ({ page }) => {
     await page.goto("/registrar?mode=session");
-    await expectAboveTabBar(page, page.getByRole("button", { name: /Guardar sesion/ }));
+    await expectAboveTabBar(page, page.getByRole("button", { name: /Guardar sesión/ }));
   });
 
   test("morning save button sits above the tab bar", async ({ page }) => {

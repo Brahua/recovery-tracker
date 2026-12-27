@@ -135,11 +135,11 @@ test.describe.serial("edit past sessions", () => {
     const newDate = dayAt(5);
 
     await openSessionEditor(page, sessionId);
-    await expect(page.getByRole("slider", { name: "Despues" })).toHaveValue("2");
+    await expect(page.getByRole("slider", { name: "Después" })).toHaveValue("2");
     await expect(page.getByRole("button", { name: "Usar rutina" })).toHaveCount(0);
     await expectNoAxeViolations(page);
 
-    await page.getByRole("slider", { name: "Despues" }).fill("4");
+    await page.getByRole("slider", { name: "Después" }).fill("4");
     await sessionExerciseRow(page, "Step-up").click();
     await exerciseDialog(page).getByLabel("Repeticiones").fill("12");
     await closeExerciseDialog(page);

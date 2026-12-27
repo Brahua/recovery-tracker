@@ -3,7 +3,7 @@
 //   cached: no user data and no authenticated pages.
 // - Push: shows reminder notifications and opens the right screen when one is tapped.
 // Bump CACHE_VERSION when offline.html or its icon changes.
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 const CACHE_NAME = `rr-offline-${CACHE_VERSION}`;
 const OFFLINE_URL = "/offline.html";
 const PRECACHE = [OFFLINE_URL, "/icons/icon-192.png"];

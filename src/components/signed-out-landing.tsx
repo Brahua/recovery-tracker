@@ -154,7 +154,7 @@ export function SignedOutLanding({
         ) : null}
         {!supabaseEnv ? (
           <p className="rr-landing-notice" role="alert">
-            Configura las variables publicas de Supabase para habilitar el acceso.
+            Configura las variables públicas de Supabase para habilitar el acceso.
           </p>
         ) : null}
 

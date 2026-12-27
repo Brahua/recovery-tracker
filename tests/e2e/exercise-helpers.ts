@@ -7,12 +7,12 @@ export function toast(page: Page, message: string) {
 export async function openSessionForm(page: Page) {
   await page.goto("/registrar?mode=session");
   await expect(page.getByRole("heading", { name: "Registrar" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Sesion" })).toHaveAttribute("aria-current", "page");
+  await expect(page.getByRole("link", { name: "Sesión" })).toHaveAttribute("aria-current", "page");
 }
 
 export async function fillSessionBasics(page: Page) {
   await page.getByRole("slider", { name: "Durante" }).fill("3");
-  await page.getByRole("slider", { name: "Despues" }).fill("2");
+  await page.getByRole("slider", { name: "Después" }).fill("2");
   await page.getByText("Media", { exact: true }).click();
   await page.getByText("Mejor que antes", { exact: true }).click();
 }
@@ -62,8 +62,8 @@ export async function closeExerciseDialog(page: Page) {
 }
 
 export async function saveSession(page: Page) {
-  await page.getByRole("button", { name: "Guardar sesion" }).click();
-  await expect(page.getByRole("heading", { name: "Sesion hecha." })).toBeVisible();
+  await page.getByRole("button", { name: "Guardar sesión" }).click();
+  await expect(page.getByRole("heading", { name: "Sesión hecha." })).toBeVisible();
   await expect(toast(page, "Sesión guardada")).toBeVisible();
   const sessionId = new URL(page.url()).searchParams.get("sessionId");
   expect(sessionId).toBeTruthy();

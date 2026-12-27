@@ -33,7 +33,7 @@ export function ReportQuestions({ questions }: { questions: string[] }) {
           </button>
         );
       })}
-      <p>Marca las que quieras llevar · apareceran al imprimir el reporte</p>
+      <p>Marca las que quieras llevar · aparecerán al imprimir el reporte</p>
     </div>
   );
 }

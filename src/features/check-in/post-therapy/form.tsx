@@ -161,7 +161,7 @@ function SaveButton({
       disabled={!isComplete || pending}
       type="submit"
     >
-      <span>{pending ? "Guardando..." : isEditing ? "Guardar cambios" : "Guardar sesion"}</span>
+      <span>{pending ? "Guardando..." : isEditing ? "Guardar cambios" : "Guardar sesión"}</span>
       <span>
         <small>{isComplete ? readyLabel : `faltan ${missingSteps}`}</small>
         <b aria-hidden="true">→</b>
@@ -284,7 +284,7 @@ export function PostTherapyForm({
             {editingSession ? null : (
               <nav aria-label="Tipo de registro" className="rr-mode-switch">
                 <Link aria-current="page" className="is-active" href="/registrar?mode=session">
-                  Sesion
+                  Sesión
                 </Link>
                 <Link href="/registrar?mode=morning">Mañana</Link>
               </nav>
@@ -368,7 +368,7 @@ export function PostTherapyForm({
                 value={painDuring}
               />
               <RitualPainSlider
-                label="Despues"
+                label="Después"
                 name="painAfter"
                 onChange={setPainAfter}
                 value={painAfter}
@@ -377,8 +377,8 @@ export function PostTherapyForm({
           </section>
 
           <section className="rr-form-card rr-load-card">
-            <SectionHeader complete title="Esfuerzo de la sesion" />
-            <p className="rr-field-question">¿Que tan exigente fue la sesion?</p>
+            <SectionHeader complete title="Esfuerzo de la sesión" />
+            <p className="rr-field-question">¿Qué tan exigente fue la sesión?</p>
             <div
               className="rr-choice-row rr-load-choice-row"
               role="group"
@@ -527,7 +527,7 @@ export function PostTherapyForm({
             <section className="rr-recent-sessions">
               <h2>Recientes</h2>
               {recentSessions.length === 0 ? (
-                <p>Tu primera sesion aparecera aqui despues de guardarla.</p>
+                <p>Tu primera sesión aparecerá aquí después de guardarla.</p>
               ) : (
                 recentSessions.slice(0, 2).map((session) => (
                   <article key={session.id}>

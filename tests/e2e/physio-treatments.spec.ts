@@ -50,11 +50,11 @@ test.describe("physio treatments", () => {
 
     await treatmentGroup(page, "Terapia manual").getByRole("button", { name: "+ Otro" }).click();
     await expect(treatmentRows(page).nth(2)).toContainText("Escribe qué tratamiento fue.");
-    await expect(page.getByRole("button", { name: /Guardar sesion/ })).toBeDisabled();
+    await expect(page.getByRole("button", { name: /Guardar sesión/ })).toBeDisabled();
     await treatmentRows(page).nth(2).getByLabel("Nombre").fill(otherName);
 
     await treatmentsCard(page).getByLabel("Indicaciones del fisio (opcional)").fill(instructions);
-    await expect(page.getByRole("button", { name: /Guardar sesion/ })).toContainText(
+    await expect(page.getByRole("button", { name: /Guardar sesión/ })).toContainText(
       "0 ejercicios · 3 tratamientos",
     );
     const sessionId = await saveSession(page);
@@ -96,7 +96,7 @@ test.describe("physio treatments", () => {
     await page.getByText("En casa", { exact: true }).click();
     await expect(treatmentsCard(page)).toHaveCount(0);
     await expect(page.getByRole("heading", { name: "Ejercicios", exact: true })).toBeVisible();
-    await expect(page.getByRole("button", { name: /Guardar sesion/ })).toBeDisabled();
+    await expect(page.getByRole("button", { name: /Guardar sesión/ })).toBeDisabled();
 
     await addQuickExercise(page, "Bicicleta 5-10 min");
     await sessionExerciseRow(page, "Bicicleta 5-10 min").click();
@@ -104,7 +104,7 @@ test.describe("physio treatments", () => {
       .getByLabel(/Duración total/)
       .fill("10");
     await closeExerciseDialog(page);
-    await expect(page.getByRole("button", { name: /Guardar sesion/ })).toBeEnabled();
+    await expect(page.getByRole("button", { name: /Guardar sesión/ })).toBeEnabled();
     const sessionId = await saveSession(page);
 
     await page.goto("/historial");

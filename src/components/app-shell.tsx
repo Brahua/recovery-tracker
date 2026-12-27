@@ -81,7 +81,7 @@ export function AppShell({ demoTitle, user, streak, children }: AppShellProps) {
           <span>Recovery Tracker</span>
         </Link>
 
-        <nav aria-label="Navegacion principal" className="rr-sidebar-nav">
+        <nav aria-label="Navegación principal" className="rr-sidebar-nav">
           {appTabs.map((tab) => {
             const active = isTabActive(pathname, tab.href, tab.match);
 
@@ -102,10 +102,10 @@ export function AppShell({ demoTitle, user, streak, children }: AppShellProps) {
         </nav>
 
         <div className="rr-sidebar-footer">
-          <section className="rr-streak-card" aria-label={`Racha de ${streak} dias`}>
+          <section className="rr-streak-card" aria-label={`Racha de ${streak} días`}>
             <p>Racha</p>
             <strong>
-              {streak} dia{streak === 1 ? "" : "s"} <span aria-hidden="true">●</span>
+              {streak} día{streak === 1 ? "" : "s"} <span aria-hidden="true">●</span>
             </strong>
             <small>La constancia tambien cuenta.</small>
           </section>
@@ -122,7 +122,7 @@ export function AppShell({ demoTitle, user, streak, children }: AppShellProps) {
             </div>
             <form action={signOutAction}>
               <FormPendingReporter />
-              <button title="Cerrar sesion" type="submit">
+              <button title="Cerrar sesión" type="submit">
                 Salir
               </button>
             </form>
@@ -146,7 +146,7 @@ export function AppShell({ demoTitle, user, streak, children }: AppShellProps) {
         <div className="rr-main-content">{children}</div>
       </section>
 
-      <nav aria-label="Navegacion principal movil" className="rr-mobile-nav">
+      <nav aria-label="Navegación principal móvil" className="rr-mobile-nav">
         {appTabs.map((tab) => {
           const active = isTabActive(pathname, tab.href, tab.match);
 

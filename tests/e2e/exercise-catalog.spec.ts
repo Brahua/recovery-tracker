@@ -155,7 +155,7 @@ test.describe("exercise catalog", () => {
     const rows = sessionExerciseRow(page, "wall sit");
     await expect(rows).toHaveCount(2);
     await expect(rows.nth(1)).toContainText("Repetido");
-    await expect(page.getByRole("button", { name: "Guardar sesion" })).toBeDisabled();
+    await expect(page.getByRole("button", { name: "Guardar sesión" })).toBeDisabled();
   });
 
   test("merges duplicates and keeps the logged name in history", async ({ page }) => {

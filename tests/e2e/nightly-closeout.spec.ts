@@ -24,7 +24,7 @@ test.describe("older nightly closeouts", () => {
 
   test("Registrar no longer offers the closeout", async ({ page }) => {
     await page.goto("/registrar?mode=session");
-    await expect(page.getByRole("link", { name: "Cierre del dia" })).toHaveCount(0);
+    await expect(page.getByRole("link", { name: "Cierre del día" })).toHaveCount(0);
     await expect(page.getByRole("link", { name: "Mañana" })).toBeVisible();
   });
 });

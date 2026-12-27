@@ -15,7 +15,7 @@ test.describe("post-therapy check-in", () => {
 
     await page.getByRole("slider", { name: "Antes" }).fill("4");
     await page.getByRole("slider", { name: "Durante" }).fill("5");
-    await page.getByRole("slider", { name: "Despues" }).fill("3");
+    await page.getByRole("slider", { name: "Después" }).fill("3");
     await page.getByText("Media", { exact: true }).click();
 
     await addQuickExercise(page, "Bicicleta 5-10 min");
@@ -42,29 +42,29 @@ test.describe("post-therapy check-in", () => {
     await page.getByRole("button", { name: "Añadir nota" }).click();
     await page
       .getByPlaceholder("Algo que quieras recordar...")
-      .fill("Sesion automatizada con catalogo.");
+      .fill("Sesión automatizada con catalogo.");
 
-    await page.getByRole("button", { name: "Guardar sesion" }).click();
+    await page.getByRole("button", { name: "Guardar sesión" }).click();
 
-    await expect(page.getByRole("heading", { name: "Sesion hecha." })).toBeVisible();
-    const summary = page.getByLabel("Resumen de la sesion");
+    await expect(page.getByRole("heading", { name: "Sesión hecha." })).toBeVisible();
+    const summary = page.getByLabel("Resumen de la sesión");
     await expect(summary.getByText("Fisio guiada")).toBeVisible();
     await expect(summary.getByText("2", { exact: true })).toBeVisible();
     await expect(summary.getByText("4 → 3")).toBeVisible();
 
     await page.reload();
 
-    await expect(page.getByRole("heading", { name: "Sesion hecha." })).toBeVisible();
-    await expect(page.getByLabel("Resumen de la sesion").getByText("4 → 3")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Sesión hecha." })).toBeVisible();
+    await expect(page.getByLabel("Resumen de la sesión").getByText("4 → 3")).toBeVisible();
   });
 
   test("keeps save disabled until every required session step is complete", async ({ page }) => {
     await openSessionForm(page);
 
-    const saveButton = page.getByRole("button", { name: "Guardar sesion" });
+    const saveButton = page.getByRole("button", { name: "Guardar sesión" });
     await expect(saveButton).toBeDisabled();
     await page.getByRole("slider", { name: "Durante" }).fill("3");
-    await page.getByRole("slider", { name: "Despues" }).fill("3");
+    await page.getByRole("slider", { name: "Después" }).fill("3");
     await page.getByText("Igual", { exact: true }).click();
 
     const wallSit = await addExerciseFromCatalog(page, "wall", "Wall sit");

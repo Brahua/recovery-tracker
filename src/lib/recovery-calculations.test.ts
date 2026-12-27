@@ -276,7 +276,7 @@ describe("recovery insights", () => {
       "2026-07-10T12:00:00.000Z",
     );
 
-    expect(buildSleepPainInsight(summary)).toContain("Aun no hay suficientes noches");
+    expect(buildSleepPainInsight(summary)).toContain("Aún no hay suficientes noches");
   });
 
   it("builds a combined weekly story from the pure summaries", () => {
@@ -306,7 +306,7 @@ describe("recovery insights", () => {
     });
 
     expect(story).toContain("El dolor promedio registrado va bajando");
-    expect(story).toContain("El rebote aparecio en 3 de las ultimas 3 sesiones");
+    expect(story).toContain("El rebote apareció en 3 de las últimas 3 sesiones");
     expect(story).toContain("menos de 6 horas");
     expect(story).toContain("carga total de 9 puntos");
   });
@@ -317,7 +317,7 @@ describe("recovery insights", () => {
     ).toContain("Sin sesiones recientes");
     expect(
       buildWeeklyLoadInsight(calculateWeeklyLoad([], 7, "2026-07-10T12:00:00.000Z")),
-    ).toContain("Todavia no hay sesiones recientes");
+    ).toContain("Todavía no hay sesiones recientes");
   });
 
   it("builds fallback appointment questions when no report signal stands out", () => {
@@ -336,12 +336,12 @@ describe("recovery insights", () => {
         sessionResponseText: "Sin datos.",
         reboundAssociationText:
           "En esta ventana no hay sesiones claramente asociadas a un cierre con rebote.",
-        sleepEnergyText: "Todavia no hay cierres suficientes para resumir sueno y energia.",
+        sleepEnergyText: "Todavía no hay cierres suficientes para resumir sueño y energía.",
         noteHighlights: [],
         appointmentQuestions: [],
       }),
     ).toEqual([
-      "Que variable conviene vigilar mejor en la siguiente semana: dolor, carga, rebote o sueno?",
+      "¿Qué variable conviene vigilar mejor en la siguiente semana: dolor, carga, rebote o sueño?",
     ]);
   });
 });

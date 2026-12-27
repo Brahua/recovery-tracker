@@ -13,7 +13,7 @@ import { getWeeklyAdherence } from "@/lib/session-goal-progress";
 
 export interface ReportNote {
   date: string;
-  source: "Cierre nocturno" | "Registro de la mañana" | "Sesion" | "Indicaciones del fisio";
+  source: "Cierre nocturno" | "Registro de la mañana" | "Sesión" | "Indicaciones del fisio";
   text: string;
 }
 
@@ -76,7 +76,7 @@ export function createReportViewModel(
         ? [
             {
               date: getRecoveryDateKey(session.occurredAt),
-              source: "Sesion" as const,
+              source: "Sesión" as const,
               text: session.notes,
             },
           ]

@@ -61,54 +61,54 @@ function formatSignedValue(value: number | undefined) {
 
 export function buildPainTrendInsight(summary: PainTrendSummary) {
   if (summary.sampleCount === 0) {
-    return "Todavia no hay registros suficientes para leer una tendencia de dolor.";
+    return "Todavía no hay registros suficientes para leer una tendencia de dolor.";
   }
 
   if (summary.direction === "DOWN") {
-    return `El dolor promedio registrado va bajando en la ventana de ${summary.windowDays} dias (${formatSignedValue(summary.delta)}).`;
+    return `El dolor promedio registrado va bajando en la ventana de ${summary.windowDays} días (${formatSignedValue(summary.delta)}).`;
   }
 
   if (summary.direction === "UP") {
-    return `El dolor promedio registrado va subiendo en la ventana de ${summary.windowDays} dias (${formatSignedValue(summary.delta)}).`;
+    return `El dolor promedio registrado va subiendo en la ventana de ${summary.windowDays} días (${formatSignedValue(summary.delta)}).`;
   }
 
-  return `El dolor registrado se mantiene bastante estable en los ultimos ${summary.windowDays} dias.`;
+  return `El dolor registrado se mantiene bastante estable en los últimos ${summary.windowDays} días.`;
 }
 
 export function buildWeeklyLoadInsight(summary: WeeklyLoadSummary) {
   if (summary.sessionCount === 0) {
-    return "Todavia no hay sesiones recientes para resumir la carga semanal.";
+    return "Todavía no hay sesiones recientes para resumir la carga semanal.";
   }
 
-  return `Se registraron ${summary.sessionCount} sesion${summary.sessionCount === 1 ? "" : "es"} con una carga total de ${summary.totalLoad} puntos en ${summary.windowDays} dias.`;
+  return `Se registraron ${summary.sessionCount} ${summary.sessionCount === 1 ? "sesión" : "sesiones"} con una carga total de ${summary.totalLoad} puntos en ${summary.windowDays} días.`;
 }
 
 export function buildReboundInsight(summary: ReboundSummary) {
   if (summary.sessionCount === 0) {
-    return "Sin sesiones recientes, todavia no se puede observar rebote post-sesion.";
+    return "Sin sesiones recientes, todavía no se puede observar rebote post-sesión.";
   }
 
   if (summary.reboundCount === 0) {
-    return `No aparece rebote en los registros asociados a las ultimas ${summary.sessionCount} sesiones.`;
+    return `No aparece rebote en los registros asociados a las últimas ${summary.sessionCount} sesiones.`;
   }
 
-  return `El rebote aparecio en ${summary.reboundCount} de las ultimas ${summary.sessionCount} sesiones registradas.`;
+  return `El rebote apareció en ${summary.reboundCount} de las últimas ${summary.sessionCount} sesiones registradas.`;
 }
 
 export function buildSleepPainInsight(summary: SleepPainSummary) {
   if (summary.relationship === "INSUFFICIENT_DATA") {
-    return "Aun no hay suficientes noches para comparar sueno contra dolor.";
+    return "Aún no hay suficientes noches para comparar sueño contra dolor.";
   }
 
   if (summary.relationship === "HIGHER_AFTER_LOW_SLEEP") {
-    return `Despues de las noches de menos de 6 horas, el dolor fue ${summary.painDelta} punto${summary.painDelta === 1 ? "" : "s"} mas alto en promedio.`;
+    return `Después de las noches de menos de 6 horas, el dolor fue ${summary.painDelta} punto${summary.painDelta === 1 ? "" : "s"} más alto en promedio.`;
   }
 
   if (summary.relationship === "LOWER_AFTER_LOW_SLEEP") {
-    return `En esta ventana corta, despues de las noches de menos de 6 horas el dolor fue ${Math.abs(summary.painDelta ?? 0)} punto${Math.abs(summary.painDelta ?? 0) === 1 ? "" : "s"} mas bajo en promedio.`;
+    return `En esta ventana corta, después de las noches de menos de 6 horas el dolor fue ${Math.abs(summary.painDelta ?? 0)} punto${Math.abs(summary.painDelta ?? 0) === 1 ? "" : "s"} más bajo en promedio.`;
   }
 
-  return "Por ahora no se ve una diferencia clara entre sueno corto y dolor.";
+  return "Por ahora no se ve una diferencia clara entre sueño corto y dolor.";
 }
 
 export function buildWeeklyRecoveryStory(input: RecoveryInsightsInput) {
@@ -129,7 +129,7 @@ function average(values: number[]) {
 }
 
 function formatWindowLabel(windowDays: number) {
-  return `${windowDays} dias`;
+  return `${windowDays} días`;
 }
 
 export function buildSessionResponseReport(
@@ -141,7 +141,7 @@ export function buildSessionResponseReport(
   const filtered = filterSessionsByRange(sessions, range);
 
   if (filtered.length === 0) {
-    return "Todavia no hay sesiones recientes para resumir la respuesta post-terapia.";
+    return "Todavía no hay sesiones recientes para resumir la respuesta post-terapia.";
   }
 
   const betterCount = filtered.filter((session) => session.finalState === "BETTER").length;
@@ -150,7 +150,7 @@ export function buildSessionResponseReport(
     filtered.map((session) => session.painAfter - session.painBefore),
   );
 
-  return `En ${formatWindowLabel(windowDays)} hubo ${filtered.length} sesion${filtered.length === 1 ? "" : "es"}; ${betterCount} terminaron mejor y ${worseCount} peor. El cambio promedio entre dolor antes y despues fue ${painDeltaAverage ?? "--"} punto${painDeltaAverage === 1 || painDeltaAverage === -1 ? "" : "s"}.`;
+  return `En ${formatWindowLabel(windowDays)} hubo ${filtered.length} ${filtered.length === 1 ? "sesión" : "sesiones"}; ${betterCount} terminaron mejor y ${worseCount} peor. El cambio promedio entre dolor antes y después fue ${painDeltaAverage ?? "--"} punto${painDeltaAverage === 1 || painDeltaAverage === -1 ? "" : "s"}.`;
 }
 
 export function buildReboundAssociationReport(
@@ -179,7 +179,7 @@ export function buildReboundAssociationReport(
     .slice(0, 3)
     .map((item) => item.name);
 
-  return `Las sesiones que coincidieron con rebote fueron ${reboundSessions.length}. Los ejercicios que mas se repiten en ese grupo son: ${topExercises.join(", ")}.`;
+  return `Las sesiones que coincidieron con rebote fueron ${reboundSessions.length}. Los ejercicios que más se repiten en ese grupo son: ${topExercises.join(", ")}.`;
 }
 
 export function buildSleepEnergyReport(
@@ -191,7 +191,7 @@ export function buildSleepEnergyReport(
   const filtered = filterSignalsByRange(signals, range);
 
   if (filtered.length === 0) {
-    return "Todavia no hay registros suficientes para resumir el sueno.";
+    return "Todavía no hay registros suficientes para resumir el sueño.";
   }
 
   const averageSleep = average(filtered.map((signal) => signal.sleepHours));
@@ -201,8 +201,8 @@ export function buildSleepEnergyReport(
   );
 
   return averageEnergy === undefined
-    ? `En ${formatWindowLabel(windowDays)}, el sueno promedio fue ${averageSleep ?? "--"} h.`
-    : `En ${formatWindowLabel(windowDays)}, el sueno promedio fue ${averageSleep ?? "--"} h y la energia promedio ${averageEnergy}/5.`;
+    ? `En ${formatWindowLabel(windowDays)}, el sueño promedio fue ${averageSleep ?? "--"} h.`
+    : `En ${formatWindowLabel(windowDays)}, el sueño promedio fue ${averageSleep ?? "--"} h y la energía promedio ${averageEnergy}/5.`;
 }
 
 export function buildStiffnessReport(
@@ -235,28 +235,28 @@ export function buildAppointmentQuestions(summary: MedicalReportSummary) {
   const questions: string[] = [];
 
   if (summary.painTrend.direction === "UP") {
-    questions.push("Que cambios recientes conviene revisar si el dolor va subiendo?");
+    questions.push("¿Qué cambios recientes conviene revisar si el dolor va subiendo?");
   }
 
   if (summary.highPainDays.length > 0) {
     questions.push(
-      "Hay algo en comun en los dias con dolor mas alto que valga la pena revisar en consulta?",
+      "¿Hay algo en común en los días con dolor más alto que valga la pena revisar en consulta?",
     );
   }
 
   if (summary.reboundAssociationText.includes("coincidieron con rebote")) {
-    questions.push("Estos ejercicios o combinaciones merecen algun ajuste cuando aparece rebote?");
+    questions.push("¿Estos ejercicios o combinaciones merecen algún ajuste cuando aparece rebote?");
   }
 
-  if (summary.sleepEnergyText.includes("sueno promedio")) {
+  if (summary.sleepEnergyText.includes("sueño promedio")) {
     questions.push(
-      "Conviene observar alguna relacion entre noches cortas, energia y respuesta del dia siguiente?",
+      "¿Conviene observar alguna relación entre noches cortas, energía y respuesta del día siguiente?",
     );
   }
 
   if (questions.length === 0) {
     questions.push(
-      "Que variable conviene vigilar mejor en la siguiente semana: dolor, carga, rebote o sueno?",
+      "¿Qué variable conviene vigilar mejor en la siguiente semana: dolor, carga, rebote o sueño?",
     );
   }
 

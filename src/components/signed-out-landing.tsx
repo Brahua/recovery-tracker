@@ -7,8 +7,8 @@ import { DemoPicker } from "@/features/demo/demo-picker";
 const benefits = [
   {
     icon: "session",
-    title: "Registrar sesion",
-    description: "Ejercicios del dia en dos toques.",
+    title: "Registrar sesión",
+    description: "Ejercicios del día en dos toques.",
   },
   {
     icon: "sun",
@@ -123,10 +123,10 @@ export function SignedOutLanding({
           <p className="rr-landing-eyebrow">Rehabilitación y recuperación</p>
           <h1>
             Vuelve
-            <span>mas fuerte.</span>
+            <span>más fuerte.</span>
           </h1>
           <p className="rr-landing-subhead">
-            Tu ritual diario de recuperacion: claro, medible y a tu ritmo.
+            Tu ritual diario de recuperación: claro, medible y a tu ritmo.
           </p>
         </div>
 
@@ -149,7 +149,7 @@ export function SignedOutLanding({
 
         {errorMessage ? (
           <p className="rr-landing-notice rr-landing-notice--error" role="alert">
-            No pudimos iniciar la sesion: {errorMessage}
+            No pudimos iniciar la sesión: {errorMessage}
           </p>
         ) : null}
         {!supabaseEnv ? (
@@ -167,15 +167,15 @@ export function SignedOutLanding({
             <strong>68%</strong>
           </div>
           <div className="rr-landing-peek-copy">
-            <span>Dia 24 · Semana 4</span>
+            <span>Día 24 · Semana 4</span>
             <strong>
-              Asi se ve
+              Así se ve
               <br />
               tu progreso
             </strong>
           </div>
           <span className="rr-landing-streak">
-            Racha de 6 dias <i />
+            Racha de 6 días <i />
           </span>
         </aside>
 
@@ -193,8 +193,8 @@ export function SignedOutLanding({
       </section>
 
       <footer className="rr-landing-footer">
-        Disenado junto a fisioterapeutas <span aria-hidden="true">·</span> No sustituye consejo
-        medico
+        Diseñado junto a fisioterapeutas <span aria-hidden="true">·</span> No sustituye consejo
+        médico
       </footer>
     </main>
   );

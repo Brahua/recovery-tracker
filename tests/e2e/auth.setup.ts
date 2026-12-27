@@ -6,7 +6,7 @@ const authFile = "playwright/.auth/user.json";
 // starts on Hoy; tests/e2e/onboarding.spec.ts covers the tour with fresh users.
 test("authenticated storage state is available", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Vuelve mas fuerte." })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Vuelve más fuerte." })).toBeVisible();
   await page.getByRole("button", { name: "Sesión de prueba anónima" }).click();
   await expect(page).toHaveURL(/\/bienvenida$/);
   await page.getByRole("button", { name: "Saltar" }).click();

@@ -8,7 +8,7 @@ A mobile-first app, in Spanish, for tracking injury rehab: what you did, how you
 
 ## The problem
 
-Rehab symptoms change from day to day, so it is hard to tell whether you are improving, which exercises irritate the injury, or what to report at the next appointment. I started this app during my own knee rehab to replace guesswork with a short daily record. It now supports other injuries too.
+Rehab symptoms change from day to day, so it is hard to tell whether you are improving, which exercises irritate the injury, or what to report at the next appointment. Recovery Ritual replaces guesswork with a short daily record, for any injury.
 
 ## What it does
 

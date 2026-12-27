@@ -131,7 +131,7 @@ function WeeklyLoadChart({ sessions, now }: { sessions: RehabSession[]; now: str
       </div>
       <p className="rr-insights-caption">
         <strong>
-          {current} sesion{current === 1 ? "" : "es"}
+          {current} {current === 1 ? "sesión" : "sesiones"}
         </strong>{" "}
         esta semana
       </p>
@@ -193,7 +193,7 @@ function SleepPainChart({ signals }: { signals: DailySignal[] }) {
 
   return (
     <svg
-      aria-label="Comparacion entre horas de sueño y dolor"
+      aria-label="Comparación entre horas de sueño y dolor"
       className="rr-sleep-chart"
       preserveAspectRatio="none"
       role="img"
@@ -255,13 +255,13 @@ function TreatmentResponse({ items }: { items: TreatmentResponseItem[] }) {
           <p>
             <strong>{item.label}</strong>
             <span>
-              {item.sessionCount} sesion{item.sessionCount === 1 ? "" : "es"}
+              {item.sessionCount} {item.sessionCount === 1 ? "sesión" : "sesiones"}
             </span>
           </p>
           {item.hasEnoughData ? (
             <dl>
               <div>
-                <dt>Dolor en la sesion</dt>
+                <dt>Dolor en la sesión</dt>
                 <dd>
                   <b>{formatSigned(item.painDeltaWith)}</b> con ·{" "}
                   {formatSigned(item.painDeltaWithout)} sin
@@ -277,7 +277,7 @@ function TreatmentResponse({ items }: { items: TreatmentResponseItem[] }) {
             </dl>
           ) : (
             <small>
-              Aun pocos datos: {item.sessionCount} de {minTreatmentSessionsForComparison} sesiones
+              Aún pocos datos: {item.sessionCount} de {minTreatmentSessionsForComparison} sesiones
               para comparar.
             </small>
           )}
@@ -330,7 +330,7 @@ export function RecoveryDashboard({ now, range, recentSessions, signals }: Recov
       <header className="rr-insights-header">
         <div>
           <p className="rr-kicker">
-            {range === "all" ? "Historial completo" : "Ultimas 4 semanas"}
+            {range === "all" ? "Historial completo" : "Últimas 4 semanas"}
           </p>
           <h1 className="rr-page-title">Insights</h1>
         </div>
@@ -389,7 +389,7 @@ export function RecoveryDashboard({ now, range, recentSessions, signals }: Recov
             <p className="rr-insights-caption">{buildSleepPainInsight(sleepPain)}</p>
           </InsightCard>
 
-          <InsightCard title="Ejercicios mas frecuentes">
+          <InsightCard title="Ejercicios más frecuentes">
             <ExerciseBars items={exercises} />
           </InsightCard>
 
@@ -397,7 +397,7 @@ export function RecoveryDashboard({ now, range, recentSessions, signals }: Recov
             <InsightCard title="Tratamientos del centro">
               <TreatmentResponse items={treatmentResponse} />
               <p className="rr-insights-caption">
-                Cambio medio de dolor (despues − antes) y rebote reportado, en sesiones de fisio con
+                Cambio medio de dolor (después − antes) y rebote reportado, en sesiones de fisio con
                 y sin cada tratamiento. Es una coincidencia, no una causa.
               </p>
             </InsightCard>

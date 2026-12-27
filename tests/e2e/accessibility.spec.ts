@@ -17,7 +17,7 @@ import {
 
 const SIGNED_IN_SCREENS = [
   { name: "Hoy", path: "/", ready: /^Hola,/ },
-  { name: "Registrar sesion", path: "/registrar?mode=session", ready: null },
+  { name: "Registrar sesión", path: "/registrar?mode=session", ready: null },
   { name: "Cómo amaneciste", path: "/registrar?mode=morning", ready: null },
   { name: "Historial", path: "/historial", ready: null },
   { name: "Insights", path: "/insights", ready: null },

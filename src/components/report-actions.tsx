@@ -13,8 +13,8 @@ export function ReportActions() {
     try {
       if (navigator.share) {
         await navigator.share({
-          title: "Reporte de recuperacion",
-          text: "Resumen de mi seguimiento de recuperacion.",
+          title: "Reporte de recuperación",
+          text: "Resumen de mi seguimiento de recuperación.",
           url: window.location.href,
         });
         return;

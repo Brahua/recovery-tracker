@@ -43,7 +43,7 @@ const closeouts: NightlyCloseout[] = [
     sleepHours: 7.5,
     sleepQuality: 4,
     reboundPainLevel: "MILD",
-    notes: "Sin rigidez al final del dia.",
+    notes: "Sin rigidez al final del día.",
     createdAt: "2026-07-16T22:00:00.000Z",
     updatedAt: "2026-07-16T22:00:00.000Z",
   },
@@ -79,11 +79,11 @@ describe("createReportViewModel", () => {
       {
         date: "2026-07-16",
         source: "Cierre nocturno",
-        text: "Sin rigidez al final del dia.",
+        text: "Sin rigidez al final del día.",
       },
       {
         date: "2026-07-15",
-        source: "Sesion",
+        source: "Sesión",
         text: "Mejor control al bajar.",
       },
     ]);

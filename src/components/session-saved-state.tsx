@@ -20,10 +20,10 @@ const sessionTypeLabels: Record<SessionType, string> = {
 };
 
 function formatSessionContext(value?: string) {
-  if (!value) return "Sesion registrada";
+  if (!value) return "Sesión registrada";
 
   const date = new Date(value);
-  if (Number.isNaN(date.getTime())) return "Sesion registrada";
+  if (Number.isNaN(date.getTime())) return "Sesión registrada";
 
   return new Intl.DateTimeFormat("es-PE", {
     day: "numeric",
@@ -85,10 +85,10 @@ export function SessionSavedState({
           </div>
         </div>
 
-        <h1>Sesion hecha.</h1>
+        <h1>Sesión hecha.</h1>
         <p className="rr-success-summary">{body}</p>
 
-        <section className="rr-success-stats" aria-label="Resumen de la sesion">
+        <section className="rr-success-stats" aria-label="Resumen de la sesión">
           <div>
             <strong>{session ? sessionTypeLabels[session.sessionType] : "—"}</strong>
             <span>Tipo</span>
@@ -126,7 +126,7 @@ export function SessionSavedState({
           </div>
           <p>
             <strong>
-              {visibleStreak} dia{visibleStreak === 1 ? "" : "s"} seguido
+              {visibleStreak} día{visibleStreak === 1 ? "" : "s"} seguido
               {visibleStreak === 1 ? "" : "s"}
             </strong>
             {" — tu registro de hoy ya cuenta."}

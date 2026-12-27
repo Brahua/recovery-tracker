@@ -18,7 +18,7 @@ describe("auth callback errors", () => {
     expect(getAuthCallbackErrorCopy("exchange_failed")).toEqual({
       title: "No pudimos verificar el acceso.",
       description:
-        "Inicia el acceso nuevamente desde la misma direccion y el mismo navegador. No cambies entre localhost, 127.0.0.1 o la IP de tu red.",
+        "Inicia el acceso nuevamente desde la misma dirección y el mismo navegador. No cambies entre localhost, 127.0.0.1 o la IP de tu red.",
     });
   });
 

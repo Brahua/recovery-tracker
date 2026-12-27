@@ -42,7 +42,7 @@ export function resolveRegistrarMode(
 export function buildSessionSuccessState(day: DayProgress, summary?: string): RitualSuccessConfig {
   const missing = Math.max(0, day.perDay - day.count);
   return {
-    eyebrow: "Sesion guardada",
+    eyebrow: "Sesión guardada",
     title: day.met ? "Día completo." : `Llevas ${day.count} de ${day.perDay} sesiones hoy.`,
     body:
       summary ??

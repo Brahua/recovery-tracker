@@ -33,7 +33,7 @@ test.describe("PWA", () => {
 
   test("offline page is readable and accessible", async ({ page }) => {
     await page.goto("/offline.html");
-    await expect(page.getByRole("heading", { name: "Sin conexion" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Sin conexión" })).toBeVisible();
     await expect(page.getByRole("link", { name: "Reintentar" })).toHaveAttribute("href", "/");
     const results = await new AxeBuilder({ page })
       .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
@@ -59,7 +59,7 @@ test.describe("PWA", () => {
     await context.setOffline(true);
     try {
       await page.goto("/historial");
-      await expect(page.getByRole("heading", { name: "Sin conexion" })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Sin conexión" })).toBeVisible();
     } finally {
       await context.setOffline(false);
     }

@@ -252,7 +252,7 @@ export function MorningCheckinForm({
           <div className="rr-registrar-controls">
             {editingCheckin ? null : (
               <nav aria-label="Tipo de registro" className="rr-mode-switch">
-                <Link href="/registrar?mode=session">Sesion</Link>
+                <Link href="/registrar?mode=session">Sesión</Link>
                 <Link aria-current="page" className="is-active" href="/registrar?mode=morning">
                   Mañana
                 </Link>

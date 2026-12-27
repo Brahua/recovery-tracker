@@ -144,7 +144,7 @@ function TherapistNotesCard({ notes }: { notes: LatestTherapistNotes }) {
   return (
     <section aria-labelledby="rr-therapist-notes-title" className="rr-therapist-notes-card">
       <p id="rr-therapist-notes-title">Indicaciones del fisio</p>
-      <small>Sesion del {shortDateFormatter.format(new Date(notes.occurredAt))}</small>
+      <small>Sesión del {shortDateFormatter.format(new Date(notes.occurredAt))}</small>
       <span>{notes.notes}</span>
     </section>
   );
@@ -296,19 +296,19 @@ export function TodayOverview({
 
           <section className="rr-milestone-card">
             <div>
-              <strong>Proximo hito: 30 dias de registro</strong>
-              <b>{30 - loggedDays} dias</b>
+              <strong>Próximo hito: 30 días de registro</strong>
+              <b>{30 - loggedDays} días</b>
             </div>
             <span>
               <i style={{ width: `${milestoneProgress}%` }} />
             </span>
-            <p>{loggedDays} de 30 dias recientes con actividad registrada</p>
+            <p>{loggedDays} de 30 días recientes con actividad registrada</p>
           </section>
 
           <section className="rr-recent-card">
-            <p>Lo mas reciente</p>
+            <p>Lo más reciente</p>
             <article>
-              <small>Ultima sesion</small>
+              <small>Última sesión</small>
               <strong>
                 {latestSession
                   ? shortDateFormatter.format(new Date(latestSession.occurredAt))
@@ -321,7 +321,7 @@ export function TodayOverview({
                         ? ` · ${formatTreatmentCount(latestSession.treatments.length)}`
                         : ""
                     } · dolor ${latestSession.painAfter}/10`
-                  : "Tu primera sesion aparecera aqui."}
+                  : "Tu primera sesión aparecerá aquí."}
               </span>
             </article>
             <article>
@@ -342,19 +342,19 @@ export function TodayOverview({
           <PreviewLink
             glyph="IN"
             href="/insights"
-            subtitle="Revisa dolor, carga, sueno y rebote"
+            subtitle="Revisa dolor, carga, sueño y rebote"
             title="Insights"
           />
           <PreviewLink
             glyph="RP"
             href="/reporte"
-            subtitle="Prepara una conversacion con tu especialista"
+            subtitle="Prepara una conversación con tu especialista"
             title="Reporte para consulta"
           />
         </aside>
       </div>
 
-      <footer className="rr-today-footer">Un dia a la vez. Vas bien.</footer>
+      <footer className="rr-today-footer">Un día a la vez. Vas bien.</footer>
     </div>
   );
 }

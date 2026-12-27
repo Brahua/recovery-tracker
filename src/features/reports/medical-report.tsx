@@ -101,9 +101,9 @@ export function MedicalReport({
   const { pending: pendingGoals, achieved: achievedGoals } = splitGoals(goals);
   const hasData = report.recordCount > 0 || report.sessionCount > 0;
   const ranges = [
-    { days: 30, href: "/reporte", label: "30 dias" },
+    { days: 30, href: "/reporte", label: "30 días" },
     { days: 14, href: "/reporte?range=14", label: "2 semanas" },
-    { days: 7, href: "/reporte?range=7", label: "7 dias" },
+    { days: 7, href: "/reporte?range=7", label: "7 días" },
   ] as const;
 
   return (
@@ -147,7 +147,7 @@ export function MedicalReport({
             <span>Registros</span>
             <strong>
               {report.recordCount}
-              <small>/{windowDays} dias</small>
+              <small>/{windowDays} días</small>
             </strong>
           </div>
           <div>
@@ -160,11 +160,11 @@ export function MedicalReport({
         </section>
 
         <section className="rr-report-grid">
-          <ReportCard number="01" title="Evolucion del dolor">
+          <ReportCard number="01" title="Evolución del dolor">
             {line ? (
               <div className="rr-report-pain-chart">
                 <svg
-                  aria-label="Evolucion del dolor"
+                  aria-label="Evolución del dolor"
                   preserveAspectRatio="none"
                   role="img"
                   viewBox="0 0 520 100"
@@ -180,11 +180,11 @@ export function MedicalReport({
                 </svg>
               </div>
             ) : (
-              <p className="rr-report-empty">Aun no hay cierres en este rango.</p>
+              <p className="rr-report-empty">Aún no hay cierres en este rango.</p>
             )}
             <p className="rr-report-copy">{buildPainTrendInsight(summary.painTrend)}</p>
             <div className="rr-high-pain-days">
-              <h3>Dias con dolor alto (6 o mas)</h3>
+              <h3>Días con dolor alto (6 o más)</h3>
               {summary.highPainDays.length > 0 ? (
                 summary.highPainDays.map((day) => (
                   <div key={day.date}>
@@ -194,7 +194,7 @@ export function MedicalReport({
                   </div>
                 ))
               ) : (
-                <p>No aparecen dias de 6/10 o mas.</p>
+                <p>No aparecen días de 6/10 o más.</p>
               )}
             </div>
           </ReportCard>
@@ -223,8 +223,8 @@ export function MedicalReport({
             {report.physioSessionCount > 0 ? (
               <div className="rr-report-treatments">
                 <h3>
-                  Tratamientos del centro · {report.physioSessionCount} sesion
-                  {report.physioSessionCount === 1 ? "" : "es"} de fisio
+                  Tratamientos del centro · {report.physioSessionCount}{" "}
+                  {report.physioSessionCount === 1 ? "sesión" : "sesiones"} de fisio
                 </h3>
                 {report.treatments.length > 0 ? (
                   <ul>
@@ -256,12 +256,12 @@ export function MedicalReport({
             <div className="rr-report-stats">
               <div>
                 <strong>{formatNumber(report.averageSleepHours)} h</strong>
-                <span>sueno medio</span>
+                <span>sueño medio</span>
               </div>
               {report.averageEnergy === undefined ? null : (
                 <div>
                   <strong>{formatNumber(report.averageEnergy)}/5</strong>
-                  <span>energia media al cierre</span>
+                  <span>energía media al cierre</span>
                 </div>
               )}
             </div>

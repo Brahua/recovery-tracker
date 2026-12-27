@@ -25,7 +25,7 @@ const sessions: RehabSession[] = [
     ],
     finalState: "BETTER",
     treatments: [],
-    notes: "La rodilla respondio mejor de lo esperado.",
+    notes: "La rodilla respondió mejor de lo esperado.",
     createdAt: "2026-07-08T18:10:00.000Z",
     updatedAt: "2026-07-08T18:10:00.000Z",
   },
@@ -53,7 +53,7 @@ const closeouts: NightlyCloseout[] = [
     sleepHours: 5,
     sleepQuality: 2,
     reboundPainLevel: "MODERATE",
-    notes: "Dolor alto al final del dia.",
+    notes: "Dolor alto al final del día.",
     createdAt: "2026-07-08T23:00:00.000Z",
     updatedAt: "2026-07-08T23:00:00.000Z",
   },
@@ -93,8 +93,8 @@ describe("medical report insights", () => {
   it("summarizes sleep and energy conservatively", () => {
     const text = buildSleepEnergyReport(toDailySignals(closeouts), 7, "2026-07-10T12:00:00.000Z");
 
-    expect(text).toContain("sueno promedio");
-    expect(text).toContain("energia promedio");
+    expect(text).toContain("sueño promedio");
+    expect(text).toContain("energía promedio");
   });
 
   it("summarizes stiffness only from closeouts that recorded it", () => {
@@ -155,17 +155,17 @@ describe("medical report insights", () => {
       highPainDays: [
         { date: "2026-07-10", pain: 7, source: "closeout", label: "Dolor al final del día" },
       ],
-      sessionResponseText: "En 7 dias hubo 2 sesiones.",
+      sessionResponseText: "En 7 días hubo 2 sesiones.",
       reboundAssociationText:
-        "Las sesiones que coincidieron con rebote fueron 1. Los ejercicios que mas se repiten en ese grupo son: Step-up.",
-      sleepEnergyText: "En 7 dias, el sueno promedio fue 6 h y la energia promedio 3/5.",
+        "Las sesiones que coincidieron con rebote fueron 1. Los ejercicios que más se repiten en ese grupo son: Step-up.",
+      sleepEnergyText: "En 7 días, el sueño promedio fue 6 h y la energía promedio 3/5.",
       noteHighlights: [],
       appointmentQuestions: [],
     });
 
-    expect(questions).toContain("Que cambios recientes conviene revisar si el dolor va subiendo?");
+    expect(questions).toContain("¿Qué cambios recientes conviene revisar si el dolor va subiendo?");
     expect(questions).toContain(
-      "Estos ejercicios o combinaciones merecen algun ajuste cuando aparece rebote?",
+      "¿Estos ejercicios o combinaciones merecen algún ajuste cuando aparece rebote?",
     );
   });
 });

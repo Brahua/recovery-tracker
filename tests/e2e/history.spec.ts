@@ -28,7 +28,7 @@ test.describe("history", () => {
 
     await expect(page.getByTestId("global-progress")).toHaveClass(/is-active/);
     await expect(
-      page.getByRole("navigation", { name: "Navegacion principal", exact: true }),
+      page.getByRole("navigation", { name: "Navegación principal", exact: true }),
     ).toBeVisible();
     releaseHistoryRequest();
     await navigation;
@@ -52,8 +52,8 @@ test.describe("history", () => {
     await exercise.getByLabel("Repeticiones").fill("11");
     await exercise.getByLabel(/^Peso/).fill("7.5");
     await closeExerciseDialog(page);
-    await page.getByRole("button", { name: "Guardar sesion" }).click();
-    await expect(page.getByRole("heading", { name: "Sesion hecha." })).toBeVisible();
+    await page.getByRole("button", { name: "Guardar sesión" }).click();
+    await expect(page.getByRole("heading", { name: "Sesión hecha." })).toBeVisible();
     const savedSessionId = new URL(page.url()).searchParams.get("sessionId");
     expect(savedSessionId).toBeTruthy();
 

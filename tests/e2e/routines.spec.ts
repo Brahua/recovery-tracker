@@ -75,7 +75,7 @@ test.describe("routines", () => {
   });
 
   test("saves a logged session as a routine", async ({ page }) => {
-    const name = uniqueName("Desde sesion e2e");
+    const name = uniqueName("Desde sesión e2e");
     await openSessionForm(page);
     await fillSessionBasics(page);
     const wallSit = await addExerciseFromCatalog(page, "wall", "Wall sit");

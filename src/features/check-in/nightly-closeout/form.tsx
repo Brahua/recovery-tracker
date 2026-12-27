@@ -125,7 +125,7 @@ function CloseoutSaveButton({
       disabled={!isComplete || pending}
       type="submit"
     >
-      <span>{pending ? "Guardando..." : isEditing ? "Guardar cambios" : "Cerrar el dia"}</span>
+      <span>{pending ? "Guardando..." : isEditing ? "Guardar cambios" : "Cerrar el día"}</span>
       <span>
         <small>{isComplete ? "1 min" : `faltan ${missingSteps}`}</small>
         <b aria-hidden="true">☾</b>
@@ -260,9 +260,9 @@ export function NightlyCloseoutForm({
           <div className="rr-registrar-controls">
             {editingCloseout ? null : (
               <nav aria-label="Tipo de registro" className="rr-mode-switch">
-                <Link href="/registrar?mode=session">Sesion</Link>
+                <Link href="/registrar?mode=session">Sesión</Link>
                 <Link aria-current="page" className="is-active" href="/registrar?mode=closeout">
-                  Cierre del dia
+                  Cierre del día
                 </Link>
               </nav>
             )}
@@ -308,7 +308,7 @@ export function NightlyCloseoutForm({
             <strong>El día ya está hecho.</strong>
             <p>
               {sessionForDate
-                ? `Sesion completada · ${sessionForDate.exercises.length} ejercicios · dolor ${sessionForDate.painBefore}→${sessionForDate.painAfter}. Solo queda cerrarlo.`
+                ? `Sesión completada · ${sessionForDate.exercises.length} ejercicios · dolor ${sessionForDate.painBefore}→${sessionForDate.painAfter}. Solo queda cerrarlo.`
                 : `Puedes cerrar ${selectedDate === today ? "el día" : "ese día"} aunque no haya una sesión registrada.`}
             </p>
           </div>
@@ -321,7 +321,7 @@ export function NightlyCloseoutForm({
                 complete={endOfDayPain !== null}
                 desktopTitle="¿Cómo terminas el día?"
                 hint="dolor · 0 a 10"
-                title="Dolor al final del dia"
+                title="Dolor al final del día"
               />
               <RitualPainSlider
                 label="Dolor"
@@ -346,7 +346,7 @@ export function NightlyCloseoutForm({
                 <div
                   className="rr-closeout-choice-row rr-five-choice-row"
                   role="group"
-                  aria-label="Energia al final del dia"
+                  aria-label="Energía al final del día"
                 >
                   {energyOptions.map((option) => (
                     <label
@@ -420,8 +420,8 @@ export function NightlyCloseoutForm({
             <section className="rr-closeout-question rr-closeout-sleep-question">
               <CloseoutSectionHeader
                 complete={sleepQuality !== null}
-                desktopTitle="Sueno de anoche"
-                title="Sueno de anoche"
+                desktopTitle="Sueño de anoche"
+                title="Sueño de anoche"
               />
               <div className="rr-sleep-hours">
                 <h3>Horas</h3>
@@ -449,7 +449,7 @@ export function NightlyCloseoutForm({
                 <div
                   className="rr-closeout-choice-row rr-five-choice-row"
                   role="group"
-                  aria-label="Calidad del sueno"
+                  aria-label="Calidad del sueño"
                 >
                   {sleepQualityOptions.map((option) => (
                     <label
@@ -498,13 +498,13 @@ export function NightlyCloseoutForm({
               <section className="rr-closeout-recent">
                 <h2>Cierres recientes</h2>
                 {recentCloseouts.length === 0 ? (
-                  <p>Tu primer cierre aparecera aqui despues de guardarlo.</p>
+                  <p>Tu primer cierre aparecerá aquí después de guardarlo.</p>
                 ) : (
                   recentCloseouts.slice(0, 2).map((closeout) => (
                     <article key={closeout.id}>
                       <strong>{formatRecentDay(closeout.date)}</strong>
                       <span>
-                        Dolor {closeout.endOfDayPain} · energia{" "}
+                        Dolor {closeout.endOfDayPain} · energía{" "}
                         {ratingLabel(closeout.energy, energyOptions).toLowerCase()} ·{" "}
                         {formatSleepHours(closeout.sleepHours)} h{" "}
                         {ratingLabel(closeout.sleepQuality, sleepQualityOptions).toLowerCase()}

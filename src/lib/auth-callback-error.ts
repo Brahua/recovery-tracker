@@ -13,12 +13,12 @@ const authCallbackCopy: Record<AuthCallbackReason, { title: string; description:
   exchange_failed: {
     title: "No pudimos verificar el acceso.",
     description:
-      "Inicia el acceso nuevamente desde la misma direccion y el mismo navegador. No cambies entre localhost, 127.0.0.1 o la IP de tu red.",
+      "Inicia el acceso nuevamente desde la misma dirección y el mismo navegador. No cambies entre localhost, 127.0.0.1 o la IP de tu red.",
   },
   initiation_failed: {
     title: "Google no esta disponible ahora.",
     description:
-      "Supabase no pudo iniciar el acceso con Google. Revisa la configuracion del proveedor e intenta nuevamente.",
+      "Supabase no pudo iniciar el acceso con Google. Revisa la configuración del proveedor e intenta nuevamente.",
   },
   missing_code: {
     title: "El acceso no se completo.",

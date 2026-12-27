@@ -63,22 +63,22 @@ function buildMicroSummary(painBefore: number, painAfter: number, finalState: Fi
   const delta = painAfter - painBefore;
 
   if (delta < 0) {
-    return `Dolor termino ${Math.abs(delta)} punto${Math.abs(delta) === 1 ? "" : "s"} mas bajo que al inicio.`;
+    return `Dolor terminó ${Math.abs(delta)} punto${Math.abs(delta) === 1 ? "" : "s"} más bajo que al inicio.`;
   }
 
   if (delta > 0) {
-    return `Dolor termino ${delta} punto${delta === 1 ? "" : "s"} mas alto; observa como responde esta noche.`;
+    return `Dolor terminó ${delta} punto${delta === 1 ? "" : "s"} más alto; observa cómo responde esta noche.`;
   }
 
   if (finalState === "BETTER") {
-    return "La sesion quedo registrada; hoy se siente mas llevadera sin cambiar el dolor.";
+    return "La sesión quedó registrada; hoy se siente más llevadera sin cambiar el dolor.";
   }
 
   if (finalState === "WORSE") {
-    return "La sesion quedo registrada; observa si aparece rebote mas tarde.";
+    return "La sesión quedó registrada; observa si aparece rebote más tarde.";
   }
 
-  return "La sesion quedo registrada con respuesta estable.";
+  return "La sesión quedó registrada con respuesta estable.";
 }
 
 export interface PostTherapyActionState {

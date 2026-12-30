@@ -1,0 +1,552 @@
+{
+  "project": {
+    "name": "Recovery",
+    "state": "Maintenance",
+    "id": null
+  },
+  "github": "https://github.com/Brahua/recovery-tracker",
+  "modules": {
+    "01": {
+      "title": "1 · MVP y rediseño",
+      "milestone": null,
+      "tasks": {
+        "01-01": {
+          "title": "Crear el MVP",
+          "state": "Done",
+          "done": "2026-07-10",
+          "docs": [
+            "docs/specs/recovery-ritual-mvp-spec.md"
+          ],
+          "issue": null
+        },
+        "01-02": {
+          "title": "Rediseñar la app",
+          "state": "Done",
+          "done": "2026-07-16",
+          "docs": [
+            "docs/specs/recovery-ritual-ux-redesign-spec.md",
+            "docs/design/claude-design-reference.md"
+          ],
+          "issue": null
+        },
+        "01-03": {
+          "title": "Automatizar el despliegue",
+          "state": "Done",
+          "done": "2026-07-18",
+          "docs": [
+            "tasks/spec-ci-cd-vercel.md",
+            "docs/deployment.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "02": {
+      "title": "2 · Historial y series",
+      "milestone": null,
+      "tasks": {
+        "02-01": {
+          "title": "Registrar series individuales",
+          "state": "Done",
+          "done": "2026-07-17",
+          "docs": [
+            "docs/specs/recovery-history-and-exercise-sets-spec.md"
+          ],
+          "issue": null
+        },
+        "02-02": {
+          "title": "Consultar el historial y registrar días anteriores",
+          "state": "Done",
+          "done": "2026-07-17",
+          "docs": [
+            "docs/specs/recovery-history-and-exercise-sets-spec.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "03": {
+      "title": "3 · Ejercicios y rutinas",
+      "milestone": null,
+      "tasks": {
+        "03-01": {
+          "title": "Crear el catálogo de ejercicios",
+          "state": "Done",
+          "done": "2026-09-17",
+          "prs": [
+            1
+          ],
+          "docs": [
+            "docs/specs/exercise-catalog-spec.md"
+          ],
+          "issue": null
+        },
+        "03-02": {
+          "title": "Crear rutinas",
+          "state": "Done",
+          "done": "2026-09-17",
+          "prs": [
+            2,
+            3
+          ],
+          "docs": [
+            "docs/specs/routines-spec.md"
+          ],
+          "issue": null
+        },
+        "03-03": {
+          "title": "Mejorar el uso móvil, el saludo y los avisos de carga",
+          "state": "Done",
+          "done": "2026-09-18",
+          "prs": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "docs": [
+            "docs/specs/global-loading-and-feedback-spec.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "04": {
+      "title": "4 · Producción y calidad",
+      "milestone": null,
+      "tasks": {
+        "04-01": {
+          "title": "Pasar a producción",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "docs": [
+            "docs/decisions/ADR-004-promote-staging-to-production.md",
+            "docs/deployment.md"
+          ],
+          "issue": null
+        },
+        "04-02": {
+          "title": "Ordenar el design system",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            32
+          ],
+          "docs": [
+            "docs/specs/design-system-css-spec.md"
+          ],
+          "issue": null
+        },
+        "04-03": {
+          "title": "Proteger main y el esquema de la base",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            31,
+            33,
+            45
+          ],
+          "docs": [
+            "docs/deployment.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "05": {
+      "title": "5 · App instalable y avisos",
+      "milestone": null,
+      "tasks": {
+        "05-01": {
+          "title": "Instalar la app en el celular",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            17
+          ],
+          "docs": [
+            "docs/specs/pwa-and-reminders-spec.md"
+          ],
+          "issue": null
+        },
+        "05-02": {
+          "title": "Enviar recordatorios",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "docs": [
+            "docs/specs/pwa-and-reminders-spec.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "06": {
+      "title": "6 · Registro completo",
+      "milestone": null,
+      "tasks": {
+        "06-01": {
+          "title": "Registrar los tratamientos del centro",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            23,
+            24,
+            25,
+            26
+          ],
+          "docs": [
+            "docs/specs/physio-treatments-spec.md"
+          ],
+          "issue": null
+        },
+        "06-02": {
+          "title": "Corregir registros pasados",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "docs": [
+            "docs/specs/edit-past-records-spec.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "07": {
+      "title": "7 · Acceso y personalización",
+      "milestone": null,
+      "tasks": {
+        "07-01": {
+          "title": "Entrar por invitación",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            34,
+            35,
+            36
+          ],
+          "docs": [
+            "docs/decisions/ADR-005-invite-only-access.md"
+          ],
+          "issue": null
+        },
+        "07-02": {
+          "title": "Elegir tema y color",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            37,
+            39
+          ],
+          "docs": [
+            "docs/specs/access-onboarding-personalization-spec.md"
+          ],
+          "issue": null
+        },
+        "07-03": {
+          "title": "Recibir cuentas nuevas y cerrar sesión en el celular",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            38,
+            40,
+            41
+          ],
+          "docs": [
+            "docs/specs/access-onboarding-personalization-spec.md"
+          ],
+          "issue": null
+        },
+        "07-04": {
+          "title": "Unificar los encabezados y elegir la hora del cierre",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            42,
+            43,
+            44,
+            46
+          ],
+          "issue": null
+        }
+      }
+    },
+    "08": {
+      "title": "8 · Rehabilitación general y demo",
+      "milestone": null,
+      "tasks": {
+        "08-01": {
+          "title": "Elegir la lesión activa",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            47,
+            48
+          ],
+          "docs": [
+            "docs/specs/general-rehab-spec.md"
+          ],
+          "issue": null
+        },
+        "08-02": {
+          "title": "Añadir rigidez, tipos de sesión y metas",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            49,
+            50,
+            51
+          ],
+          "docs": [
+            "docs/specs/general-rehab-spec.md"
+          ],
+          "issue": null
+        },
+        "08-03": {
+          "title": "Corregir detalles visuales y la sesión que se perdía",
+          "state": "Done",
+          "done": "2026-10-03",
+          "prs": [
+            52,
+            53,
+            54
+          ],
+          "issue": null
+        },
+        "08-04": {
+          "title": "Abrir el modo demo",
+          "state": "Done",
+          "done": "2026-10-06",
+          "prs": [
+            55,
+            56
+          ],
+          "docs": [
+            "docs/specs/demo-mode-spec.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "09": {
+      "title": "9 · Mañana y meta de sesiones",
+      "milestone": null,
+      "tasks": {
+        "09-01": {
+          "title": "Cambiar de dominio",
+          "state": "Done",
+          "done": "2026-11-16",
+          "prs": [
+            57
+          ],
+          "docs": [
+            "docs/deployment.md"
+          ],
+          "issue": null
+        },
+        "09-02": {
+          "title": "Medir la meta de sesiones",
+          "state": "Done",
+          "done": "2026-11-16",
+          "prs": [
+            58,
+            59
+          ],
+          "docs": [
+            "docs/specs/morning-checkin-and-daily-goal-spec.md"
+          ],
+          "issue": null
+        },
+        "09-03": {
+          "title": "Registrar la mañana",
+          "state": "Done",
+          "done": "2026-11-16",
+          "prs": [
+            60,
+            61,
+            62
+          ],
+          "docs": [
+            "docs/specs/morning-checkin-and-daily-goal-spec.md"
+          ],
+          "issue": null
+        },
+        "09-04": {
+          "title": "Pulir el README, los textos y las pruebas",
+          "state": "Done",
+          "done": "2026-12-30",
+          "prs": [
+            63,
+            64,
+            65
+          ],
+          "issue": null
+        }
+      }
+    },
+    "10": {
+      "title": "10 · Cierre de pendientes",
+      "milestone": null,
+      "tasks": {
+        "10-01": {
+          "title": "Probar con mi cuenta la lesión, las metas, la edición y la mañana",
+          "state": "Todo",
+          "docs": [
+            "docs/HANDOFF.md"
+          ],
+          "issue": null
+        },
+        "10-02": {
+          "title": "Confirmar que el iPhone no pierde la sesión",
+          "state": "Todo",
+          "docs": [
+            "docs/HANDOFF.md"
+          ],
+          "issue": null
+        },
+        "10-03": {
+          "title": "Probar y restablecer la demo",
+          "state": "Todo",
+          "docs": [
+            "docs/specs/demo-mode-spec.md"
+          ],
+          "issue": null
+        },
+        "10-04": {
+          "title": "Guardar en git la configuración de Claude y corregir la tilde de «también»",
+          "state": "Todo",
+          "issue": null
+        },
+        "10-05": {
+          "title": "Renovar el token de Supabase",
+          "state": "Todo",
+          "due": "2027-09-01",
+          "docs": [
+            "docs/deployment.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "11": {
+      "title": "11 · Progreso y análisis",
+      "milestone": null,
+      "tasks": {
+        "11-01": {
+          "title": "Ver el progreso por ejercicio",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        },
+        "11-02": {
+          "title": "Guardar la rutina usada en cada sesión",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        },
+        "11-03": {
+          "title": "Ver el calendario",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        },
+        "11-04": {
+          "title": "Elegir la etapa de la recuperación",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "12": {
+      "title": "12 · Citas y datos médicos",
+      "milestone": null,
+      "tasks": {
+        "12-01": {
+          "title": "Ver la línea de tiempo de tratamientos",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        },
+        "12-02": {
+          "title": "Generar un PDF real del reporte",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        },
+        "12-03": {
+          "title": "Marcar las zonas de dolor",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        },
+        "12-04": {
+          "title": "Guardar documentos médicos",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        },
+        "12-05": {
+          "title": "Resumir la semana con IA",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        }
+      }
+    },
+    "13": {
+      "title": "13 · Portal para fisios",
+      "milestone": null,
+      "tasks": {
+        "13-01": {
+          "title": "Escribir la spec del portal",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": null
+        }
+      }
+    }
+  }
+}

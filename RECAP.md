@@ -23,7 +23,7 @@ Brief original: `recovery_tracker_app_brief.md`. Visión del producto: `docs/ide
 | UI | React 19.2, Tailwind CSS 4 |
 | Validación | Zod 4 |
 | Backend y datos | **Supabase** (Postgres con RLS, Auth solo con Google OAuth; login anónimo solo en el Supabase local de los tests), usando `@supabase/ssr` directamente, sin API propia |
-| Tests | Vitest (313 tests unitarios), Playwright (E2E críticos, incluido axe de accesibilidad) |
+| Tests | Vitest (tests unitarios), Playwright (E2E: CI corre todas las specs de `tests/e2e`, incluido axe de accesibilidad) |
 | CI/CD | GitHub Actions → Supabase + Vercel (trunk-based, igual que `brahua-os`) |
 | Hosting | Vercel: `brahua-lab/recovery-tracker`, en **https://recovery.brahua.com** |
 | Node | 24 (`.nvmrc`) |

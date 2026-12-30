@@ -38,7 +38,7 @@ push a main ─────────┬─ quality
 - Solo corre un deploy a la vez (`concurrency: deploy-production`), en el orden de los merges.
 - Si la migración falla, el job falla y la app no se despliega con un esquema viejo.
 - La CLI de Vercel está fijada a `vercel@61.1.0` y las acciones de GitHub (`checkout`, `setup-node`, `upload-artifact`) en `@v7`, igual que en `brahua-os`.
-- `e2e:critical` incluye `tests/e2e/accessibility.spec.ts` (axe, WCAG 2.1 A/AA).
+- `e2e:critical` corre todas las specs de `tests/e2e` (incluida `accessibility.spec.ts`: axe, WCAG 2.1 A/AA). Una spec nueva entra sola en CI; no hay lista que mantener.
 
 ## Cambios con migraciones
 

@@ -7,6 +7,7 @@ The format is based on Keep a Changelog and this project currently follows Seman
 ## [Unreleased]
 
 ### Changed
+- `e2e:critical` runs every spec in `tests/e2e` instead of a hand-kept list, so CI now also covers the morning check-in, goals and the demo picker, and new specs are included automatically.
 - Landing copy: added the missing Spanish accents.
 - App copy: added the missing Spanish accents and opening question marks on every screen, the insights and report texts and the offline page (service worker cache bumped to `v2` so installed apps refresh it).
 - The nightly closeout is replaced by an optional morning check-in, "¿Cómo amaneciste?": last night's sleep (hours and quality), pain and stiffness on waking, and the rebound from the day before (asked only when that day had sessions). New table `morning_checkins` (migration `20261117000000_morning_checkins.sql`, additive); older closeouts stay readable and editable. Hoy offers it all day, Historial shows and edits it, the reminder asks for it (08:00 by default) and Insights and the Reporte read both sources through `lib/daily-signals`, tying each rebound to the day of the sessions it answers to. Spec: `docs/specs/morning-checkin-and-daily-goal-spec.md`.

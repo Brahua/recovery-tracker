@@ -43,7 +43,6 @@ test.describe("morning check-in", () => {
     await expectNoAxeViolations(page);
     await page.getByRole("button", { name: "Restar media hora" }).click();
     await answerBasics(page, "3");
-    await page.getByRole("button", { name: "+ Añadir nota (opcional)" }).click();
     await page.getByLabel("Nota de la mañana").fill("Me desperté una vez.");
     await saveButton(page).click();
 
@@ -103,6 +102,8 @@ test.describe("morning check-in", () => {
   });
 
   test("rejects a future date on the server without losing the answers", async ({ page }) => {
+    // On mobile the note starts folded behind a button; on desktop it is always open.
+    await page.setViewportSize({ width: 390, height: 844 });
     await openMorning(page);
     await answerBasics(page, "4");
     await page.getByRole("button", { name: "+ Añadir nota (opcional)" }).click();

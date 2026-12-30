@@ -1,0 +1,595 @@
+{
+  "project": {
+    "name": "Recovery Tracker",
+    "identifier": "P-BRA-7",
+    "id": "ef51f3ed-2cc3-4412-b004-f148aca96f48",
+    "state": "Maintenance"
+  },
+  "github": "https://github.com/Brahua/recovery-tracker",
+  "modules": {
+    "01": {
+      "title": "1 · MVP y rediseño",
+      "milestone": "637cc5b5-fb76-43f4-ae02-b3d417b03fc1",
+      "tasks": {
+        "01-01": {
+          "title": "Crear el MVP",
+          "state": "Done",
+          "done": "2026-07-10",
+          "docs": [
+            "docs/specs/recovery-ritual-mvp-spec.md"
+          ],
+          "issue": "BRA-200",
+          "id": "9b7d2b17-8a22-431f-9742-4b6314af8569"
+        },
+        "01-02": {
+          "title": "Rediseñar la app",
+          "state": "Done",
+          "done": "2026-07-16",
+          "docs": [
+            "docs/specs/recovery-ritual-ux-redesign-spec.md",
+            "docs/design/claude-design-reference.md"
+          ],
+          "issue": "BRA-201",
+          "id": "de655c4e-1ef7-4cf2-96b9-ed5b96b4da76"
+        },
+        "01-03": {
+          "title": "Automatizar el despliegue",
+          "state": "Done",
+          "done": "2026-07-20",
+          "docs": [
+            "tasks/spec-ci-cd-vercel.md",
+            "docs/deployment.md"
+          ],
+          "issue": "BRA-202",
+          "id": "b9638b15-d1d1-44ac-8fc2-2e825351caca"
+        }
+      }
+    },
+    "02": {
+      "title": "2 · Historial y series",
+      "milestone": "28c9b2fe-92c1-415c-9a77-baaec173808d",
+      "tasks": {
+        "02-01": {
+          "title": "Registrar series individuales",
+          "state": "Done",
+          "done": "2026-07-16",
+          "docs": [
+            "docs/specs/recovery-history-and-exercise-sets-spec.md"
+          ],
+          "issue": "BRA-203",
+          "id": "3dbf4dc6-a4b1-4f00-a2da-638a30289ef1"
+        },
+        "02-02": {
+          "title": "Consultar el historial y registrar días anteriores",
+          "state": "Done",
+          "done": "2026-07-17",
+          "docs": [
+            "docs/specs/recovery-history-and-exercise-sets-spec.md"
+          ],
+          "issue": "BRA-204",
+          "id": "0933ad73-69c8-4b24-ab74-e7df420ed152"
+        }
+      }
+    },
+    "03": {
+      "title": "3 · Ejercicios y rutinas",
+      "milestone": "8d7e939e-4335-4472-ab58-5153b12c6434",
+      "tasks": {
+        "03-01": {
+          "title": "Crear el catálogo de ejercicios",
+          "state": "Done",
+          "done": "2026-09-16",
+          "prs": [
+            1
+          ],
+          "docs": [
+            "docs/specs/exercise-catalog-spec.md"
+          ],
+          "issue": "BRA-205",
+          "id": "cdd4e453-15b9-439c-bdb6-b48ff3e9ee79"
+        },
+        "03-02": {
+          "title": "Crear rutinas",
+          "state": "Done",
+          "done": "2026-09-17",
+          "prs": [
+            2,
+            3
+          ],
+          "docs": [
+            "docs/specs/routines-spec.md"
+          ],
+          "issue": "BRA-206",
+          "id": "88713579-ff50-4d58-adcf-6e184810ff7d"
+        },
+        "03-03": {
+          "title": "Mejorar el uso móvil, el saludo y los avisos de carga",
+          "state": "Done",
+          "done": "2026-09-17",
+          "prs": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "docs": [
+            "docs/specs/global-loading-and-feedback-spec.md"
+          ],
+          "issue": "BRA-207",
+          "id": "2aacc434-cf43-4ece-a0d0-af8fb74b8ee5"
+        }
+      }
+    },
+    "04": {
+      "title": "4 · Producción y calidad",
+      "milestone": "3e3b15df-9388-460e-aa25-7b8312cf62d4",
+      "tasks": {
+        "04-01": {
+          "title": "Pasar a producción",
+          "state": "Done",
+          "done": "2026-09-30",
+          "prs": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "docs": [
+            "docs/decisions/ADR-004-promote-staging-to-production.md",
+            "docs/deployment.md"
+          ],
+          "issue": "BRA-208",
+          "id": "18d3d264-a60d-4901-9c98-3cc82512f3df"
+        },
+        "04-02": {
+          "title": "Ordenar el design system",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            32
+          ],
+          "docs": [
+            "docs/specs/design-system-css-spec.md"
+          ],
+          "issue": "BRA-209",
+          "id": "70a557eb-7dac-4ee2-a0e7-00b65db1f2bc"
+        },
+        "04-03": {
+          "title": "Proteger main y el esquema de la base",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            31,
+            33,
+            45
+          ],
+          "docs": [
+            "docs/deployment.md"
+          ],
+          "issue": "BRA-210",
+          "id": "d4695cd2-19a1-4fba-bd12-583cfd7487b8"
+        }
+      }
+    },
+    "05": {
+      "title": "5 · App instalable y avisos",
+      "milestone": "39d69279-2826-4648-a2e6-06d694cb5209",
+      "tasks": {
+        "05-01": {
+          "title": "Instalar la app en el celular",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            17
+          ],
+          "docs": [
+            "docs/specs/pwa-and-reminders-spec.md"
+          ],
+          "issue": "BRA-211",
+          "id": "85bb2faa-39dc-4242-a4fa-154f863f0161"
+        },
+        "05-02": {
+          "title": "Enviar recordatorios",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "docs": [
+            "docs/specs/pwa-and-reminders-spec.md"
+          ],
+          "issue": "BRA-212",
+          "id": "6fb43ed0-1ea2-40c6-b112-c4a5efb7b5f2"
+        }
+      }
+    },
+    "06": {
+      "title": "6 · Registro completo",
+      "milestone": "39351c13-bde3-4cd1-8811-e0ecf15fb464",
+      "tasks": {
+        "06-01": {
+          "title": "Registrar los tratamientos del centro",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            23,
+            24,
+            25,
+            26
+          ],
+          "docs": [
+            "docs/specs/physio-treatments-spec.md"
+          ],
+          "issue": "BRA-213",
+          "id": "cbe4b088-c35c-48a7-ad08-00d2f8a0e278"
+        },
+        "06-02": {
+          "title": "Corregir registros pasados",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "docs": [
+            "docs/specs/edit-past-records-spec.md"
+          ],
+          "issue": "BRA-214",
+          "id": "ee76816b-d7c8-434c-92d2-fba6fd943281"
+        }
+      }
+    },
+    "07": {
+      "title": "7 · Acceso y personalización",
+      "milestone": "b5621ea4-3815-4d68-8099-ee5769f1d037",
+      "tasks": {
+        "07-01": {
+          "title": "Entrar por invitación",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            34,
+            35,
+            36
+          ],
+          "docs": [
+            "docs/decisions/ADR-005-invite-only-access.md"
+          ],
+          "issue": "BRA-215",
+          "id": "120072f3-5627-4f15-8233-2e88369153f0"
+        },
+        "07-02": {
+          "title": "Elegir tema y color",
+          "state": "Done",
+          "done": "2026-10-01",
+          "prs": [
+            37,
+            39
+          ],
+          "docs": [
+            "docs/specs/access-onboarding-personalization-spec.md"
+          ],
+          "issue": "BRA-216",
+          "id": "d1729173-ad97-4b2a-959e-d66abf9e4e55"
+        },
+        "07-03": {
+          "title": "Recibir cuentas nuevas y cerrar sesión en el celular",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            38,
+            40,
+            41
+          ],
+          "docs": [
+            "docs/specs/access-onboarding-personalization-spec.md"
+          ],
+          "issue": "BRA-217",
+          "id": "2db11648-c0ea-4e7b-8a72-a9a22ef8c6c6"
+        },
+        "07-04": {
+          "title": "Unificar los encabezados y elegir la hora del cierre",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            42,
+            43,
+            44,
+            46
+          ],
+          "issue": "BRA-218",
+          "id": "bee75e06-aa75-4f9b-becf-ecb3a07b96a4"
+        }
+      }
+    },
+    "08": {
+      "title": "8 · Rehabilitación general y demo",
+      "milestone": "abeb779b-385e-42dc-adcf-1599abce81cd",
+      "tasks": {
+        "08-01": {
+          "title": "Elegir la lesión activa",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            47,
+            48
+          ],
+          "docs": [
+            "docs/specs/general-rehab-spec.md"
+          ],
+          "issue": "BRA-219",
+          "id": "c8922f10-9daa-4a65-9c8b-4a8ceb2d2c34"
+        },
+        "08-02": {
+          "title": "Añadir rigidez, tipos de sesión y metas",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            49,
+            50,
+            51
+          ],
+          "docs": [
+            "docs/specs/general-rehab-spec.md"
+          ],
+          "issue": "BRA-220",
+          "id": "58410e90-f0e6-4c80-943f-c01a43edcdb9"
+        },
+        "08-03": {
+          "title": "Corregir detalles visuales y la sesión que se perdía",
+          "state": "Done",
+          "done": "2026-10-02",
+          "prs": [
+            52,
+            53,
+            54
+          ],
+          "issue": "BRA-221",
+          "id": "6e75b3bd-93bd-47d4-bac2-67b503b23121"
+        },
+        "08-04": {
+          "title": "Abrir el modo demo",
+          "state": "Done",
+          "done": "2026-10-06",
+          "prs": [
+            55,
+            56
+          ],
+          "docs": [
+            "docs/specs/demo-mode-spec.md"
+          ],
+          "issue": "BRA-222",
+          "id": "19b71236-3cb7-44ed-abc8-4f7e5ece1258"
+        }
+      }
+    },
+    "09": {
+      "title": "9 · Mañana y meta de sesiones",
+      "milestone": "60f473ab-d7ee-4120-b007-58703f0e052e",
+      "tasks": {
+        "09-01": {
+          "title": "Cambiar de dominio",
+          "state": "Done",
+          "done": "2026-11-16",
+          "prs": [
+            57
+          ],
+          "docs": [
+            "docs/deployment.md"
+          ],
+          "issue": "BRA-223",
+          "id": "67cca8ad-e792-4ff1-8f61-7f476077db1a"
+        },
+        "09-02": {
+          "title": "Medir la meta de sesiones",
+          "state": "Done",
+          "done": "2026-11-16",
+          "prs": [
+            58,
+            59
+          ],
+          "docs": [
+            "docs/specs/morning-checkin-and-daily-goal-spec.md"
+          ],
+          "issue": "BRA-224",
+          "id": "5ec3d0dc-3537-4b24-b0c5-a823785a95cb"
+        },
+        "09-03": {
+          "title": "Registrar la mañana",
+          "state": "Done",
+          "done": "2026-11-16",
+          "prs": [
+            60,
+            61,
+            62
+          ],
+          "docs": [
+            "docs/specs/morning-checkin-and-daily-goal-spec.md"
+          ],
+          "issue": "BRA-225",
+          "id": "0171c53f-7458-4f87-b9e5-6623c0b2ef16"
+        },
+        "09-04": {
+          "title": "Pulir el README, los textos y las pruebas",
+          "state": "Done",
+          "done": "2026-12-30",
+          "prs": [
+            63,
+            64,
+            65
+          ],
+          "issue": "BRA-226",
+          "id": "52570ef7-dea6-4704-9f79-459fcb8d653f"
+        }
+      }
+    },
+    "10": {
+      "title": "10 · Cierre de pendientes",
+      "milestone": "ad0087cb-640f-42a8-bdc8-23518e770439",
+      "tasks": {
+        "10-01": {
+          "title": "Probar con mi cuenta la lesión, las metas, la edición y la mañana",
+          "state": "Todo",
+          "docs": [
+            "docs/HANDOFF.md"
+          ],
+          "issue": "BRA-185",
+          "id": "023471fb-9226-4b7a-bf28-26edadfe9cc2"
+        },
+        "10-02": {
+          "title": "Confirmar que el iPhone no pierde la sesión",
+          "state": "Todo",
+          "docs": [
+            "docs/HANDOFF.md"
+          ],
+          "issue": "BRA-186",
+          "id": "02218505-84a5-40dc-a36b-e33ea7a9f208"
+        },
+        "10-03": {
+          "title": "Probar y restablecer la demo",
+          "state": "Todo",
+          "docs": [
+            "docs/specs/demo-mode-spec.md"
+          ],
+          "issue": "BRA-187",
+          "id": "a70e3bc8-2450-416a-adde-c2cc02580c69"
+        },
+        "10-04": {
+          "title": "Guardar en git la configuración de Claude y corregir la tilde de «también»",
+          "state": "Todo",
+          "issue": "BRA-188",
+          "id": "c5cc8b3b-e9ec-4909-a5c0-c9117563fc70"
+        },
+        "10-05": {
+          "title": "Renovar el token de Supabase",
+          "state": "Todo",
+          "due": "2027-09-01",
+          "docs": [
+            "docs/deployment.md"
+          ],
+          "issue": "BRA-189",
+          "id": "28cbedb7-9a35-4931-90e2-8c6d21c92db4"
+        }
+      }
+    },
+    "11": {
+      "title": "11 · Progreso y análisis",
+      "milestone": "092215aa-1b8c-4550-aff2-02382dcbe6b7",
+      "tasks": {
+        "11-01": {
+          "title": "Ver el progreso por ejercicio",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-190",
+          "id": "d022d380-4eab-454d-b589-74508e73d8e2"
+        },
+        "11-02": {
+          "title": "Guardar la rutina usada en cada sesión",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-191",
+          "id": "51d99a7b-1ff9-41a8-9856-1ded63899da1"
+        },
+        "11-03": {
+          "title": "Ver el calendario",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-192",
+          "id": "65bb89ad-d25c-44c5-bc85-dfd211ef6b5b"
+        },
+        "11-04": {
+          "title": "Elegir la etapa de la recuperación",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-193",
+          "id": "1f7aa4d8-3ba6-4731-a421-779687bfd32d"
+        }
+      }
+    },
+    "12": {
+      "title": "12 · Citas y datos médicos",
+      "milestone": "aa622a47-cdd5-4c23-97c1-94ebe7b3bc8d",
+      "tasks": {
+        "12-01": {
+          "title": "Ver la línea de tiempo de tratamientos",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-194",
+          "id": "2b79dc90-3534-474a-b8ab-680bb8d43e57"
+        },
+        "12-02": {
+          "title": "Generar un PDF real del reporte",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-195",
+          "id": "0cde18ea-145a-4ea8-8b83-4d1998981502"
+        },
+        "12-03": {
+          "title": "Marcar las zonas de dolor",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-196",
+          "id": "7f20e942-c79a-4849-aa40-0e07a899aa8e"
+        },
+        "12-04": {
+          "title": "Guardar documentos médicos",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-197",
+          "id": "a836eb56-aba9-4955-8a6c-68a56b459701"
+        },
+        "12-05": {
+          "title": "Resumir la semana con IA",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-198",
+          "id": "0272e5d7-4b88-47a1-98fe-a1cf37cfd0d7"
+        }
+      }
+    },
+    "13": {
+      "title": "13 · Portal para fisios",
+      "milestone": "b65ecc4c-2850-4fc6-9adf-92a8908387ce",
+      "tasks": {
+        "13-01": {
+          "title": "Escribir la spec del portal",
+          "state": "Backlog",
+          "docs": [
+            "docs/ideas/recovery-ritual-backlog.md"
+          ],
+          "issue": "BRA-199",
+          "id": "f7aa34db-0ee1-4976-9c2e-98c1d49ce67f"
+        }
+      }
+    }
+  }
+}

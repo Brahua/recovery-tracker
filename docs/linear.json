@@ -1,14 +1,15 @@
 {
   "project": {
-    "name": "Recovery",
-    "state": "Maintenance",
-    "id": null
+    "name": "Recovery Tracker",
+    "identifier": "P-BRA-7",
+    "id": "ef51f3ed-2cc3-4412-b004-f148aca96f48",
+    "state": "Maintenance"
   },
   "github": "https://github.com/Brahua/recovery-tracker",
   "modules": {
     "01": {
       "title": "1 · MVP y rediseño",
-      "milestone": null,
+      "milestone": "637cc5b5-fb76-43f4-ae02-b3d417b03fc1",
       "tasks": {
         "01-01": {
           "title": "Crear el MVP",
@@ -43,7 +44,7 @@
     },
     "02": {
       "title": "2 · Historial y series",
-      "milestone": null,
+      "milestone": "28c9b2fe-92c1-415c-9a77-baaec173808d",
       "tasks": {
         "02-01": {
           "title": "Registrar series individuales",
@@ -67,7 +68,7 @@
     },
     "03": {
       "title": "3 · Ejercicios y rutinas",
-      "milestone": null,
+      "milestone": "8d7e939e-4335-4472-ab58-5153b12c6434",
       "tasks": {
         "03-01": {
           "title": "Crear el catálogo de ejercicios",
@@ -113,7 +114,7 @@
     },
     "04": {
       "title": "4 · Producción y calidad",
-      "milestone": null,
+      "milestone": "3e3b15df-9388-460e-aa25-7b8312cf62d4",
       "tasks": {
         "04-01": {
           "title": "Pasar a producción",
@@ -166,7 +167,7 @@
     },
     "05": {
       "title": "5 · App instalable y avisos",
-      "milestone": null,
+      "milestone": "39d69279-2826-4648-a2e6-06d694cb5209",
       "tasks": {
         "05-01": {
           "title": "Instalar la app en el celular",
@@ -200,7 +201,7 @@
     },
     "06": {
       "title": "6 · Registro completo",
-      "milestone": null,
+      "milestone": "39351c13-bde3-4cd1-8811-e0ecf15fb464",
       "tasks": {
         "06-01": {
           "title": "Registrar los tratamientos del centro",
@@ -236,7 +237,7 @@
     },
     "07": {
       "title": "7 · Acceso y personalización",
-      "milestone": null,
+      "milestone": "b5621ea4-3815-4d68-8099-ee5769f1d037",
       "tasks": {
         "07-01": {
           "title": "Entrar por invitación",
@@ -295,7 +296,7 @@
     },
     "08": {
       "title": "8 · Rehabilitación general y demo",
-      "milestone": null,
+      "milestone": "abeb779b-385e-42dc-adcf-1599abce81cd",
       "tasks": {
         "08-01": {
           "title": "Elegir la lesión activa",
@@ -352,7 +353,7 @@
     },
     "09": {
       "title": "9 · Mañana y meta de sesiones",
-      "milestone": null,
+      "milestone": "60f473ab-d7ee-4120-b007-58703f0e052e",
       "tasks": {
         "09-01": {
           "title": "Cambiar de dominio",
@@ -408,7 +409,7 @@
     },
     "10": {
       "title": "10 · Cierre de pendientes",
-      "milestone": null,
+      "milestone": "ad0087cb-640f-42a8-bdc8-23518e770439",
       "tasks": {
         "10-01": {
           "title": "Probar con mi cuenta la lesión, las metas, la edición y la mañana",
@@ -416,7 +417,8 @@
           "docs": [
             "docs/HANDOFF.md"
           ],
-          "issue": null
+          "issue": "BRA-185",
+          "id": "023471fb-9226-4b7a-bf28-26edadfe9cc2"
         },
         "10-02": {
           "title": "Confirmar que el iPhone no pierde la sesión",
@@ -424,7 +426,8 @@
           "docs": [
             "docs/HANDOFF.md"
           ],
-          "issue": null
+          "issue": "BRA-186",
+          "id": "02218505-84a5-40dc-a36b-e33ea7a9f208"
         },
         "10-03": {
           "title": "Probar y restablecer la demo",
@@ -432,12 +435,14 @@
           "docs": [
             "docs/specs/demo-mode-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-187",
+          "id": "a70e3bc8-2450-416a-adde-c2cc02580c69"
         },
         "10-04": {
           "title": "Guardar en git la configuración de Claude y corregir la tilde de «también»",
           "state": "Todo",
-          "issue": null
+          "issue": "BRA-188",
+          "id": "c5cc8b3b-e9ec-4909-a5c0-c9117563fc70"
         },
         "10-05": {
           "title": "Renovar el token de Supabase",
@@ -446,13 +451,14 @@
           "docs": [
             "docs/deployment.md"
           ],
-          "issue": null
+          "issue": "BRA-189",
+          "id": "28cbedb7-9a35-4931-90e2-8c6d21c92db4"
         }
       }
     },
     "11": {
       "title": "11 · Progreso y análisis",
-      "milestone": null,
+      "milestone": "092215aa-1b8c-4550-aff2-02382dcbe6b7",
       "tasks": {
         "11-01": {
           "title": "Ver el progreso por ejercicio",
@@ -460,7 +466,8 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-190",
+          "id": "d022d380-4eab-454d-b589-74508e73d8e2"
         },
         "11-02": {
           "title": "Guardar la rutina usada en cada sesión",
@@ -468,7 +475,8 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-191",
+          "id": "51d99a7b-1ff9-41a8-9856-1ded63899da1"
         },
         "11-03": {
           "title": "Ver el calendario",
@@ -476,7 +484,8 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-192",
+          "id": "65bb89ad-d25c-44c5-bc85-dfd211ef6b5b"
         },
         "11-04": {
           "title": "Elegir la etapa de la recuperación",
@@ -484,13 +493,14 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-193",
+          "id": "1f7aa4d8-3ba6-4731-a421-779687bfd32d"
         }
       }
     },
     "12": {
       "title": "12 · Citas y datos médicos",
-      "milestone": null,
+      "milestone": "aa622a47-cdd5-4c23-97c1-94ebe7b3bc8d",
       "tasks": {
         "12-01": {
           "title": "Ver la línea de tiempo de tratamientos",
@@ -498,7 +508,8 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-194",
+          "id": "2b79dc90-3534-474a-b8ab-680bb8d43e57"
         },
         "12-02": {
           "title": "Generar un PDF real del reporte",
@@ -506,7 +517,8 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-195",
+          "id": "0cde18ea-145a-4ea8-8b83-4d1998981502"
         },
         "12-03": {
           "title": "Marcar las zonas de dolor",
@@ -514,7 +526,8 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-196",
+          "id": "7f20e942-c79a-4849-aa40-0e07a899aa8e"
         },
         "12-04": {
           "title": "Guardar documentos médicos",
@@ -522,7 +535,8 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-197",
+          "id": "a836eb56-aba9-4955-8a6c-68a56b459701"
         },
         "12-05": {
           "title": "Resumir la semana con IA",
@@ -530,13 +544,14 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-198",
+          "id": "0272e5d7-4b88-47a1-98fe-a1cf37cfd0d7"
         }
       }
     },
     "13": {
       "title": "13 · Portal para fisios",
-      "milestone": null,
+      "milestone": "b65ecc4c-2850-4fc6-9adf-92a8908387ce",
       "tasks": {
         "13-01": {
           "title": "Escribir la spec del portal",
@@ -544,7 +559,8 @@
           "docs": [
             "docs/ideas/recovery-ritual-backlog.md"
           ],
-          "issue": null
+          "issue": "BRA-199",
+          "id": "f7aa34db-0ee1-4976-9c2e-98c1d49ce67f"
         }
       }
     }

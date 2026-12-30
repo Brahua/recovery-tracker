@@ -1,6 +1,6 @@
 ---
 name: linear-sync
-description: Bring the Linear project of Recovery Ritual in step with this repo. Use when a task is created, started, finished, changed or canceled, when a module is opened or closed, or when the user asks whether Linear is up to date.
+description: Bring the Linear project "Recovery Tracker" in step with this repo. Use when a task is created, started, finished, changed or canceled, when a module is opened or closed, or when the user asks whether Linear is up to date.
 argument-hint: "[module or task, e.g. 11 or 11-02; empty = everything]"
 ---
 
@@ -54,7 +54,7 @@ Then `---` and **`## Resultado`**, only when finished. Starts with "Terminado el
 ## Limits
 
 - **Never create issues without approval.** Show the list of titles first. After a yes, create them and add them to `docs/linear.json`.
-- The free plan allows 250 issues, not counting archived ones. Count before creating.
+- Real dates for work already finished can only be set through the Linear API, and only when the issue is created. The API needs a key from the user; ask for it.
 - Never delete issues or add the `agent-lab` label.
 - This repo is public: no personal data, health data or keys in `docs/linear.json`, nor in Linear.
 - If Linear does not respond, say so and go on with the main work; the next run catches up.

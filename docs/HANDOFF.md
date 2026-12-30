@@ -164,6 +164,7 @@ Si el token de Supabase vence, el deploy falla con HTTP 401 al migrar y no publi
 
 ## Próximos pasos
 
+- **Linear:** el trabajo está en el proyecto "Recovery Tracker" (`P-BRA-7`), con 13 hitos y 42 tareas. `docs/linear.json` une cada tarea con su issue y la skill `linear-sync` lo mantiene al día. El repo manda. Lo pendiente está en el hito 10.
 - **No hay feature en curso.** La siguiente se elige del backlog (`docs/ideas/recovery-ritual-backlog.md`).
 - Para abrir la app a cualquier cuenta de Google: Ajustes → Acceso → "Abrir a cualquier cuenta de Google" (sin desplegar).
 - PWA y recordatorios: diagnóstico del cron y secretos en `docs/deployment.md` → "Envío programado de recordatorios".

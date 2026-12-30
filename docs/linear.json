@@ -18,7 +18,8 @@
           "docs": [
             "docs/specs/recovery-ritual-mvp-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-200",
+          "id": "9b7d2b17-8a22-431f-9742-4b6314af8569"
         },
         "01-02": {
           "title": "Rediseñar la app",
@@ -28,17 +29,19 @@
             "docs/specs/recovery-ritual-ux-redesign-spec.md",
             "docs/design/claude-design-reference.md"
           ],
-          "issue": null
+          "issue": "BRA-201",
+          "id": "de655c4e-1ef7-4cf2-96b9-ed5b96b4da76"
         },
         "01-03": {
           "title": "Automatizar el despliegue",
           "state": "Done",
-          "done": "2026-07-18",
+          "done": "2026-07-20",
           "docs": [
             "tasks/spec-ci-cd-vercel.md",
             "docs/deployment.md"
           ],
-          "issue": null
+          "issue": "BRA-202",
+          "id": "b9638b15-d1d1-44ac-8fc2-2e825351caca"
         }
       }
     },
@@ -49,11 +52,12 @@
         "02-01": {
           "title": "Registrar series individuales",
           "state": "Done",
-          "done": "2026-07-17",
+          "done": "2026-07-16",
           "docs": [
             "docs/specs/recovery-history-and-exercise-sets-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-203",
+          "id": "3dbf4dc6-a4b1-4f00-a2da-638a30289ef1"
         },
         "02-02": {
           "title": "Consultar el historial y registrar días anteriores",
@@ -62,7 +66,8 @@
           "docs": [
             "docs/specs/recovery-history-and-exercise-sets-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-204",
+          "id": "0933ad73-69c8-4b24-ab74-e7df420ed152"
         }
       }
     },
@@ -73,14 +78,15 @@
         "03-01": {
           "title": "Crear el catálogo de ejercicios",
           "state": "Done",
-          "done": "2026-09-17",
+          "done": "2026-09-16",
           "prs": [
             1
           ],
           "docs": [
             "docs/specs/exercise-catalog-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-205",
+          "id": "cdd4e453-15b9-439c-bdb6-b48ff3e9ee79"
         },
         "03-02": {
           "title": "Crear rutinas",
@@ -93,12 +99,13 @@
           "docs": [
             "docs/specs/routines-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-206",
+          "id": "88713579-ff50-4d58-adcf-6e184810ff7d"
         },
         "03-03": {
           "title": "Mejorar el uso móvil, el saludo y los avisos de carga",
           "state": "Done",
-          "done": "2026-09-18",
+          "done": "2026-09-17",
           "prs": [
             4,
             5,
@@ -108,7 +115,8 @@
           "docs": [
             "docs/specs/global-loading-and-feedback-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-207",
+          "id": "2aacc434-cf43-4ece-a0d0-af8fb74b8ee5"
         }
       }
     },
@@ -119,7 +127,7 @@
         "04-01": {
           "title": "Pasar a producción",
           "state": "Done",
-          "done": "2026-10-01",
+          "done": "2026-09-30",
           "prs": [
             8,
             9,
@@ -130,7 +138,8 @@
             "docs/decisions/ADR-004-promote-staging-to-production.md",
             "docs/deployment.md"
           ],
-          "issue": null
+          "issue": "BRA-208",
+          "id": "18d3d264-a60d-4901-9c98-3cc82512f3df"
         },
         "04-02": {
           "title": "Ordenar el design system",
@@ -147,7 +156,8 @@
           "docs": [
             "docs/specs/design-system-css-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-209",
+          "id": "70a557eb-7dac-4ee2-a0e7-00b65db1f2bc"
         },
         "04-03": {
           "title": "Proteger main y el esquema de la base",
@@ -161,7 +171,8 @@
           "docs": [
             "docs/deployment.md"
           ],
-          "issue": null
+          "issue": "BRA-210",
+          "id": "d4695cd2-19a1-4fba-bd12-583cfd7487b8"
         }
       }
     },
@@ -179,7 +190,8 @@
           "docs": [
             "docs/specs/pwa-and-reminders-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-211",
+          "id": "85bb2faa-39dc-4242-a4fa-154f863f0161"
         },
         "05-02": {
           "title": "Enviar recordatorios",
@@ -195,7 +207,8 @@
           "docs": [
             "docs/specs/pwa-and-reminders-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-212",
+          "id": "6fb43ed0-1ea2-40c6-b112-c4a5efb7b5f2"
         }
       }
     },
@@ -216,7 +229,8 @@
           "docs": [
             "docs/specs/physio-treatments-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-213",
+          "id": "cbe4b088-c35c-48a7-ad08-00d2f8a0e278"
         },
         "06-02": {
           "title": "Corregir registros pasados",
@@ -231,7 +245,8 @@
           "docs": [
             "docs/specs/edit-past-records-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-214",
+          "id": "ee76816b-d7c8-434c-92d2-fba6fd943281"
         }
       }
     },
@@ -242,7 +257,7 @@
         "07-01": {
           "title": "Entrar por invitación",
           "state": "Done",
-          "done": "2026-10-02",
+          "done": "2026-10-01",
           "prs": [
             34,
             35,
@@ -251,12 +266,13 @@
           "docs": [
             "docs/decisions/ADR-005-invite-only-access.md"
           ],
-          "issue": null
+          "issue": "BRA-215",
+          "id": "120072f3-5627-4f15-8233-2e88369153f0"
         },
         "07-02": {
           "title": "Elegir tema y color",
           "state": "Done",
-          "done": "2026-10-02",
+          "done": "2026-10-01",
           "prs": [
             37,
             39
@@ -264,7 +280,8 @@
           "docs": [
             "docs/specs/access-onboarding-personalization-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-216",
+          "id": "d1729173-ad97-4b2a-959e-d66abf9e4e55"
         },
         "07-03": {
           "title": "Recibir cuentas nuevas y cerrar sesión en el celular",
@@ -278,7 +295,8 @@
           "docs": [
             "docs/specs/access-onboarding-personalization-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-217",
+          "id": "2db11648-c0ea-4e7b-8a72-a9a22ef8c6c6"
         },
         "07-04": {
           "title": "Unificar los encabezados y elegir la hora del cierre",
@@ -290,7 +308,8 @@
             44,
             46
           ],
-          "issue": null
+          "issue": "BRA-218",
+          "id": "bee75e06-aa75-4f9b-becf-ecb3a07b96a4"
         }
       }
     },
@@ -309,7 +328,8 @@
           "docs": [
             "docs/specs/general-rehab-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-219",
+          "id": "c8922f10-9daa-4a65-9c8b-4a8ceb2d2c34"
         },
         "08-02": {
           "title": "Añadir rigidez, tipos de sesión y metas",
@@ -323,18 +343,20 @@
           "docs": [
             "docs/specs/general-rehab-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-220",
+          "id": "58410e90-f0e6-4c80-943f-c01a43edcdb9"
         },
         "08-03": {
           "title": "Corregir detalles visuales y la sesión que se perdía",
           "state": "Done",
-          "done": "2026-10-03",
+          "done": "2026-10-02",
           "prs": [
             52,
             53,
             54
           ],
-          "issue": null
+          "issue": "BRA-221",
+          "id": "6e75b3bd-93bd-47d4-bac2-67b503b23121"
         },
         "08-04": {
           "title": "Abrir el modo demo",
@@ -347,7 +369,8 @@
           "docs": [
             "docs/specs/demo-mode-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-222",
+          "id": "19b71236-3cb7-44ed-abc8-4f7e5ece1258"
         }
       }
     },
@@ -365,7 +388,8 @@
           "docs": [
             "docs/deployment.md"
           ],
-          "issue": null
+          "issue": "BRA-223",
+          "id": "67cca8ad-e792-4ff1-8f61-7f476077db1a"
         },
         "09-02": {
           "title": "Medir la meta de sesiones",
@@ -378,7 +402,8 @@
           "docs": [
             "docs/specs/morning-checkin-and-daily-goal-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-224",
+          "id": "5ec3d0dc-3537-4b24-b0c5-a823785a95cb"
         },
         "09-03": {
           "title": "Registrar la mañana",
@@ -392,7 +417,8 @@
           "docs": [
             "docs/specs/morning-checkin-and-daily-goal-spec.md"
           ],
-          "issue": null
+          "issue": "BRA-225",
+          "id": "0171c53f-7458-4f87-b9e5-6623c0b2ef16"
         },
         "09-04": {
           "title": "Pulir el README, los textos y las pruebas",
@@ -403,7 +429,8 @@
             64,
             65
           ],
-          "issue": null
+          "issue": "BRA-226",
+          "id": "52570ef7-dea6-4704-9f79-459fcb8d653f"
         }
       }
     },

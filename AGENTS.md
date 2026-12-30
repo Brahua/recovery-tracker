@@ -28,6 +28,8 @@ Read first when resuming: `docs/HANDOFF.md` (exact status, work in flight and ma
 - There is a single hosted environment: production (Supabase `pevrupenrzueyzidfeah`, formerly "staging").
   It holds real data. Tests (unit and E2E) run against a throwaway local Supabase, never production.
 - Migrations are additive; anything destructive needs the owner's OK and a backup first.
+- Work is tracked in Linear (project "Recovery Tracker"). When a task starts, finishes or changes, run the `linear-sync` skill;
+  `docs/linear.json` maps tasks to issues and the repo is the source of truth.
 
 ## Styles
 

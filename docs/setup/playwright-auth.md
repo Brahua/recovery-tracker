@@ -51,7 +51,7 @@ npm run e2e
 
 ```bash
 npm run e2e:auth
-npm run e2e:critical
+npm run e2e:critical   # every spec in tests/e2e, as CI does
 ```
 
 ## What is covered now

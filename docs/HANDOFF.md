@@ -148,6 +148,8 @@ Si el token de Supabase vence, el deploy falla con HTTP 401 al migrar y no publi
 
 ## Trampas técnicas
 
+- E2E en CI: `e2e:critical` corre todo `tests/e2e`. Hasta el PR #65 era una lista escrita a mano que omitía `morning-checkin`, `goals` y `demo-mode`; no volver a listar archivos.
+
 - Título de cada módulo: `<h1 className="rr-page-title">` con `<p className="rr-kicker">` encima; las pantallas no le ponen tamaño, peso ni color propios al título. Los módulos de la barra inferior no llevan flecha de volver; solo las sub-pantallas (editar sesión o cierre, editor de rutinas). La barra inferior tiene un solo estilo (`surfaces/shell.css`).
 
 - Al mergear un PR con varios commits, `gh pr merge --squash` usa el título del PR (en español) como commit: pasar `--subject "feat: … (#N)"` en inglés (pasó en #39).
